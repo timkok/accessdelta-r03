@@ -1,0 +1,19 @@
+{
+  "name": "accessdelta",
+  "version": "3.0.0-r03",
+  "private": true,
+  "description": "AccessDelta — US pharma market access morning brief (R03)",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "ingest": "node pipeline/ingest.js",
+    "build": "node pipeline/build.js",
+    "update": "node pipeline/ingest.js && node pipeline/build.js",
+    "test": "node tests/run-tests.js",
+    "serve": "python3 -m http.server 4402 --bind 127.0.0.1 --directory ../docs",
+    "watch": "node pipeline/watch.js",
+    "watch:gaps": "node pipeline/watch.js --only-gaps"
+  }
+}

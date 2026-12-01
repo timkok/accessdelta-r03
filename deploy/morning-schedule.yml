@@ -1,0 +1,14 @@
+name: AccessDelta weekday morning schedule
+# 10:00 UTC Mon-Fri = 05:00 ET in winter (EST) and 06:00 ET in summer (EDT), so the page is ready before 07:00 ET all year.
+# Delivered DISABLED. Enable only for the designated production candidate:
+#   gh workflow enable morning-schedule.yml --repo <owner>/<repo>
+on:
+  schedule:
+    - cron: "0 10 * * 1-5"
+jobs:
+  morning:
+    uses: ./.github/workflows/update.yml
+    with:
+      trigger: schedule
+    permissions:
+      contents: write

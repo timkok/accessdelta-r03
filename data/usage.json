@@ -1,0 +1,12 @@
+{
+  "title": "本次运行用量表（R03）",
+  "rows": [
+    {"stage": "建设阶段（R03 本次对话：接手 R02、研究核验、编码、测试、部署、交付）", "model": "Claude Opus 5.5（claude-opus-5-5）", "effort": "未提供", "calls": "未提供", "input_tokens": "未提供", "output_tokens": "未提供",
+     "scope": "平台未提供累计调用次数与输入/输出 token。唯一可见参考：2026-12-02 00:03Z 应用报告本会话上下文窗口占用约 257,760 token（含 R02 对话摘要；是窗口快照，不是累计计费量）。"},
+    {"stage": "这一次更新（云端 GitHub Actions：监测 → 入库 → 构建 → 测试 → 提交 → Pages）", "model": "无（规则引擎 watch.js）", "effort": "不适用", "calls": 0, "input_tokens": 0, "output_tokens": 0,
+     "scope": "更新程序内的全部步骤；代码中没有任何模型 API 调用。真实运行记录见 data/watch-runs/ 与页头运行链接。"},
+    {"stage": "访客操作（浏览、搜索、组合筛选、详情、生成主管简报/MBA 笔记）", "model": "无", "effort": "不适用", "calls": 0, "input_tokens": 0, "output_tokens": 0,
+     "scope": "全部在访客浏览器本地运行（模板简报），不连接任何模型。"}
+  ],
+  "note": "更新程序额外调用模型 API 为 0，不代表整次 AI 任务为 0 token：建设阶段由 Claude Opus 5.5 完成，其 token 平台未提供。平台无法确认可用的轻量模型与低推理强度，因此日常更新只用可复现规则，复杂线索保留为“待核实”。"
+}

@@ -1,0 +1,52 @@
+event_id,kind,date,precision,status,estimated,label,source_ids
+EVT-04093c01,announced,2026-11-05,day,,false,CMS 发布最终规则,SRC-295fe9d7
+EVT-04093c01,published,2026-11-09,day,,false,Federal Register 刊登（2026-22792）,SRC-8f10ce58
+EVT-04093c01,effective,2026-12-05,day,final,false,最终规则生效（Federal Register 原文）,SRC-295fe9d7; SRC-8f10ce58
+EVT-0e30ea05,published,2026-11-01,day,,false,11 月公告发布,SRC-0302e41f
+EVT-0e30ea05,effective,2026-12-01,day,final,false,IV 铁剂修订、Genglycos/Pasatru 新政策、疫苗政策修订生效,SRC-0302e41f
+EVT-1c683b0d,announced,2026-11-04,day,,false,CMS 发布最终规则,SRC-77eba3a4
+EVT-1c683b0d,payment_start,2027-01-01,day,final,false,CY2027 OPPS 支付年度开始（按日历年推断）,SRC-77eba3a4
+EVT-2f213c6b,published,2026-08,month,,false,排除清单文档版本 08/01/2026,SRC-2962c1ea
+EVT-2f213c6b,contract_year,2027-01-01,day,final,false,2027 NPF 生效,SRC-2962c1ea
+EVT-47b03645,published,2026-12-01,day,,false,公告发布（具体时刻未知）,SRC-fe113e04
+EVT-47b03645,effective,2026-12-01,day,final,false,Rebyota、Review at Launch for New to Market Medications 更新生效,SRC-fe113e04
+EVT-47b03645,effective,2027-01-01,day,final,false,8 项修订与 3 项新药品政策生效,SRC-fe113e04
+EVT-527c05a8,deadline,2026-12-10,day,final,false,生物类似药初始延迟请求截止；再谈判资格信息自愿提交截止,SRC-a0a8afe9
+EVT-527c05a8,deadline,2027-01-15,day,final,false,已提交延迟请求者可更新 FDA 审评状态,SRC-a0a8afe9
+EVT-527c05a8,deadline,2027-02-01,day,final,false,CMS 公布 IPAY 2029 入选药（最多 20 个）及前 30 名候选清单,SRC-a0a8afe9
+EVT-527c05a8,deadline,2027-02-28,day,final,false,主要厂商签署谈判协议截止,SRC-a0a8afe9
+EVT-527c05a8,deadline,2027-03-01,day,final,false,厂商数据与公众意见提交截止,SRC-a0a8afe9
+EVT-57f964eb,announced,2026-11-27,day,,false,Federal Register 公开查阅归档（Filed 11-27-26 8:45 am）,SRC-22b03aae
+EVT-57f964eb,published,2026-11-30,day,,false,Federal Register 刊登（91 FR 77164）,SRC-22b03aae
+EVT-57f964eb,effective,2026-11-30,day,final,false,两项 NDA 批准撤销生效,SRC-22b03aae
+EVT-5f06009b,announced,2026-11-23,day,,false,CMS 公布谈判结果,SRC-f9080de1
+EVT-5f06009b,deadline,2027-03-01,day,final,false,CMS 公布每个 MFP 的解释说明,SRC-ae6524c6
+EVT-5f06009b,payment_start,2028-01-01,day,final,false,MFP 开始适用（价格适用年度 2028）,SRC-f5274f15
+EVT-846a19a3,event,2026-10-27,day,,false,P&T 会议,SRC-391fce0b
+EVT-846a19a3,effective,2027-01-01,day,pending_approval,false,PDL 变更生效（待 P&T、DOM 与执行主任批准）,SRC-391fce0b
+EVT-85d3bbe9,published,2026-08-03,day,,false,Federal Register 通知（2026-15633）,SRC-09a08b45
+EVT-85d3bbe9,effective,2027-01-01,day,final,false,试点生效（Federal Register 原文）,SRC-09a08b45
+EVT-86fe8afb,contract_year,2027-01-01,day,final,false,受影响处方集改为 Libre 独家,SRC-62e32cd3
+EVT-ad590d58,effective,2027-01-01,day,final,false,AHCCCS 首选药品变更生效,SRC-96c176ff
+EVT-ad590d58,event,2027-01-26,day,,false,下一次 P&T 会议（线上）,SRC-96c176ff
+EVT-b6b574d7,event,2026-11-24,day,,false,Ekitna 批准,SRC-7502221b
+EVT-b902b34f,announced,2026-11-24,day,,false,Amgen 公布和解,SRC-73e79a2c
+EVT-b902b34f,deadline,2026-12,month,pending,true,FDA 对 ABP 206 BLA 的预期行动（公司称“by the end of 2026”）,SRC-73e79a2c
+EVT-b902b34f,launch,2028-10-01,day,agreement,false,ABP 206 美国上市（以 FDA 批准为前提）,SRC-73e79a2c
+EVT-bc01e2df,effective,2027-01-01,day,final,false,强制报告开始（据 AHA）,SRC-79793f93
+EVT-bc01e2df,deadline,2027-09-30,day,final,false,首次提交截止（据 AHA）,SRC-79793f93
+EVT-c35f764d,contract_year,2027,year,pending,true,部分评论认为若赶不上投标期将滑至 2028,SRC-c292bf29
+EVT-c9d3c3a9,announced,2026-10-16,day,,false,CMS 发布拟议规则,SRC-dccc25d8
+EVT-c9d3c3a9,published,2026-10-20,day,,false,Federal Register 刊登（API 确认）,SRC-7a407d28
+EVT-c9d3c3a9,comment_close,2026-12-15,day,proposed,false,意见截止（美东 17:00，Federal Register 原文）,SRC-7a407d28
+EVT-c9d3c3a9,payment_start,2028-01-01,day,proposed,false,FBDE ≤100% FPL 仿制药共付 $1→$0（计划年度 2028 起）,SRC-dccc25d8
+EVT-db5e9081,published,2026-10-02,day,,false,Federal Register 刊登（2026-20281）,SRC-6389f819
+EVT-db5e9081,effective,2026-11-30,day,final,false,GLOBE 法规生效（Federal Register 原文）,SRC-6389f819
+EVT-db5e9081,payment_start,2027-01-01,day,final,false,模型开始（据律所解读）,SRC-9d87b2ec
+EVT-e25330c3,effective,2027-01,month,final,false,Medicaid BALANCE 分批启动窗口截至 2027-01-01（各州时间不一）,SRC-9ace4c07
+EVT-e25330c3,payment_end,2027-12-31,day,final,false,Medicare GLP-1 Bridge 结束（原定 2026-12-31）,SRC-9ace4c07
+EVT-e7500168,payment_start,2027-01-01,day,final,false,IPAY 2027 MFP 开始适用,SRC-ae6524c6
+EVT-f570e742,announced,2026-11-20,day,,false,CMS 发布（二手来源称 11-20 提交公开查阅）,SRC-d5cf0011
+EVT-f570e742,published,2026-11-25,day,,false,Federal Register 刊登（91 FR 76314）,SRC-20e19a9a
+EVT-f570e742,comment_close,2027-01-19,day,proposed,false,公众意见截止（美东 17:00）,SRC-20e19a9a
+EVT-f570e742,contract_year,2028,year,proposed,false,拟适用合同年度 CY2028,SRC-20e19a9a

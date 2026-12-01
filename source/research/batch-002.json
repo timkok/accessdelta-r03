@@ -1,0 +1,81 @@
+{
+  "batch_id": "R01-B002-federal-register-api-verification",
+  "collected_at": "2026-12-01T18:20:00Z",
+  "research_cutoff": "2026-12-01T12:00:00Z",
+  "coverage": {
+    "from": "2026-11-25",
+    "to": "2026-12-01",
+    "checked": ["Federal Register API：2026-20281、2026-23960、2026-21420、2026-22792、2026-15633（字段 publication_date、effective_on、comments_close_on、dates）"],
+    "gaps": ["Federal Register 全文检索 API 返回非 JSON，未能检索 GUARD Model 与 OPPS 正文"]
+  },
+  "sources": [
+    {"key": "fr_api_21420", "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21420/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations", "publisher": "Federal Register（API 元数据）", "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026", "doc_type": "official", "pub_date": "2026-10-20", "access": "read", "locator": "DATES：“no later than 5 p.m. Eastern Standard Time on December 15, 2026”"},
+    {"key": "fr_api_23960", "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program", "publisher": "Federal Register（API 元数据）", "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the MA Program, Part D, and PACE", "doc_type": "official", "pub_date": "2026-11-25", "access": "read", "locator": "publication_date 2026-11-25；comments_close_on 2027-01-19；RIN 0938-AV88"},
+    {"key": "fr_api_22792", "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22792/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program", "publisher": "Federal Register（API 元数据）", "title": "Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program", "doc_type": "official", "pub_date": "2026-11-09", "access": "read", "locator": "DATES：“These regulations are effective on December 5, 2026.”；RIN 0938-AV90"},
+    {"key": "fr_api_20281", "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20281/global-benchmark-for-efficient-drug-pricing-globe-model", "publisher": "Federal Register（API 元数据）", "title": "Global Benchmark for Efficient Drug Pricing (GLOBE) Model", "doc_type": "official", "pub_date": "2026-10-02", "access": "read", "locator": "DATES：“These regulations are effective on November 30, 2026.”；Abstract；RIN 0938-AV66"},
+    {"key": "fr_api_15633", "url": "https://www.federalregister.gov/documents/2026/08/03/2026-15633/notice-regarding-340b-rebate-model-pilot-program", "publisher": "Federal Register（API 元数据）", "title": "Notice Regarding 340B Rebate Model Pilot Program", "doc_type": "official", "pub_date": "2026-08-03", "access": "read", "locator": "DATES：计划须于 2026-08-24 前提交，生效日 2027-01-01，适用 IPAY 2026 与 2027 入选药"}
+  ],
+  "events": [
+    {
+      "key": "caa2026-pbm-partd-proposed-rule",
+      "revision_note": "Federal Register 原文载明意见截止为 2026-12-15，推翻此前“刊登后 60 天≈12-19”的推算。",
+      "evidence": "A",
+      "key_dates": [
+        {"kind": "published", "date": "2026-10-20", "label": "Federal Register 刊登（API 确认）", "source_keys": ["fr_api_21420"]},
+        {"kind": "comment_close", "date": "2026-12-15", "label": "意见截止（美东 17:00，Federal Register 原文）", "status": "proposed", "estimated": false, "source_keys": ["fr_api_21420"]}
+      ],
+      "remove_key_dates": [{"kind": "comment_close", "date": "2026-12-19"}],
+      "claims": [
+        {"key": "c3", "text": "意见须在 2026-12-15 美东 17:00 前提交（Federal Register 原文）。此前按 60 天推算的 12-19 有误。", "kind": "fact", "source_keys": ["fr_api_21420"], "locator": "DATES 段"}
+      ],
+      "uncertainty": {
+        "known": "条款方向与意见截止（12-15）均已由官方来源确认。",
+        "missing": "最终规则时间表；PBM“公允市场价值”定义的最终措辞。",
+        "decision_at_risk": "是否在 12-15 前提交意见；Part D PBM 合同条款重谈准备。",
+        "next_doc": {"agency": "Federal Register / Regulations.gov", "document": "2026-21420 全文 §423.505、§423.514 拟议修订文本"}
+      },
+      "analysis_patch": {"next_check": "12-15 意见截止前通读 2026-21420 Section 6224 法规文本；关注 Regulations.gov 上 PBM 与厂商意见。"}
+    },
+    {
+      "key": "negotiation-final-rule-4215f",
+      "revision_note": "补充 Federal Register 刊登日与 RIN。",
+      "key_dates": [
+        {"kind": "published", "date": "2026-11-09", "label": "Federal Register 刊登（2026-22792）", "source_keys": ["fr_api_22792"]},
+        {"kind": "effective", "date": "2026-12-05", "label": "最终规则生效（Federal Register 原文）", "status": "final", "source_keys": ["cms_4215f_fs", "fr_api_22792"]}
+      ],
+      "claims": [
+        {"key": "c5", "text": "Federal Register 2026-22792 于 2026-11-09 刊登，RIN 0938-AV90，法规 2026-12-05 生效。", "kind": "fact", "source_keys": ["fr_api_22792"], "locator": "DATES 段"}
+      ]
+    },
+    {
+      "key": "globe-model-final",
+      "revision_note": "以 Federal Register 原文补充法规生效日 2026-11-30 与模型定义。",
+      "key_dates": [
+        {"kind": "published", "date": "2026-10-02", "label": "Federal Register 刊登（2026-20281）", "source_keys": ["fr_api_20281"]},
+        {"kind": "effective", "date": "2026-11-30", "label": "GLOBE 法规生效（Federal Register 原文）", "status": "final", "source_keys": ["fr_api_20281"]}
+      ],
+      "claims": [
+        {"key": "c3", "text": "GLOBE 为 §1115A 下的强制性 Medicare 支付模型，测试以替代方法计算部分单独付费 Part B 药品的通胀回扣金额；法规 2026-11-30 生效。", "kind": "fact", "source_keys": ["fr_api_20281"], "locator": "Abstract；DATES"}
+      ]
+    },
+    {
+      "key": "340b-rebate-pilot-2027",
+      "revision_note": "以 Federal Register 通知核实生效日与适用范围；已批准厂商清单仍待核实。",
+      "evidence": "B",
+      "key_dates": [
+        {"kind": "published", "date": "2026-08-03", "label": "Federal Register 通知（2026-15633）", "source_keys": ["fr_api_15633"]},
+        {"kind": "effective", "date": "2027-01-01", "label": "试点生效（Federal Register 原文）", "status": "final", "source_keys": ["fr_api_15633"]}
+      ],
+      "claims": [
+        {"key": "c1", "text": "试点 2027-01-01 生效，适用 IPAY 2026 与 2027 入选药品在各自价格适用期内；厂商计划须于 2026-08-24 前提交。", "kind": "fact", "source_keys": ["fr_api_15633"], "locator": "DATES 段"}
+      ]
+    },
+    {
+      "key": "cy2028-ma-partd-proposed-rule",
+      "revision_note": "以 Federal Register API 确认刊登日与意见截止。",
+      "claims": [
+        {"key": "c2", "text": "意见须在 2027-01-19 美东 17:00 前提交（Federal Register API comments_close_on = 2027-01-19）。", "kind": "fact", "source_keys": ["fr_api_23960", "fr_23960_mirror"], "locator": "DATES 段"}
+      ]
+    }
+  ]
+}

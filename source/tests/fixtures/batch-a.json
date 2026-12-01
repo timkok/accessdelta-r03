@@ -1,0 +1,87 @@
+{
+ "batch_id": "FX-A",
+ "collected_at": "2026-12-01T13:00:00Z",
+ "coverage": {
+  "from": "2026-11-20",
+  "to": "2026-11-30"
+ },
+ "sources": [
+  {
+   "key": "fx_src",
+   "url": "https://example.org/fixture-source",
+   "publisher": "Fixture",
+   "title": "测试来源",
+   "doc_type": "official",
+   "pub_date": "2026-11-20",
+   "access": "read"
+  }
+ ],
+ "events": [
+  {
+   "key": "FX-A",
+   "title": "[测试夹具] FX-A",
+   "summary": "合成",
+   "event_date": {
+    "date": "2026-11-20"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 2,
+   "changes": [
+    {
+     "key": "c1",
+     "date": "2026-11-20",
+     "type": "new",
+     "summary": "首次",
+     "source_keys": [
+      "fx_src"
+     ]
+    }
+   ],
+   "claims": [
+    {
+     "key": "k1",
+     "text": "测试主张",
+     "kind": "fact",
+     "source_keys": [
+      "fx_src"
+     ],
+     "locator": "p1"
+    }
+   ]
+  },
+  {
+   "key": "FX-B",
+   "title": "[测试夹具] FX-B",
+   "summary": "合成",
+   "event_date": {
+    "date": "2026-11-20"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 2,
+   "changes": [
+    {
+     "key": "c1",
+     "date": "2026-11-20",
+     "type": "new",
+     "summary": "首次",
+     "source_keys": [
+      "fx_src"
+     ]
+    }
+   ],
+   "claims": [
+    {
+     "key": "k1",
+     "text": "测试主张",
+     "kind": "fact",
+     "source_keys": [
+      "fx_src"
+     ],
+     "locator": "p1"
+    }
+   ]
+  }
+ ]
+}

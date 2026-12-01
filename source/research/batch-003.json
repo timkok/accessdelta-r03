@@ -1,0 +1,76 @@
+{
+  "batch_id": "R02-B003-acceptance-window-research",
+  "collected_at": "2026-12-01T17:55:00Z",
+  "research_cutoff": "2026-12-01T16:30:00Z",
+  "coverage": {
+    "from": "2026-11-25",
+    "to": "2026-12-01",
+    "to_note": "R02 验收快照截止 2026-12-01 11:30 美东",
+    "checked": [
+      "Federal Register API：CMS、FDA、HRSA 2026-11-25 起刊登文件（CMS 4 份、FDA 12 份、HRSA 1 份）",
+      "Federal Register 公开查阅 2026-12-01（08:45 ET 归档，次日刊登）：FDA 5 份，均为器械、血液检测指南与禁业令，无药品准入/定价相关",
+      "UHC 商业保险公告索引（12 月公告仍只显示日期 12.01.2026，无具体时刻）"
+    ],
+    "gaps": ["UHC 12 月公告发布时刻无法证明早于 11:30 美东，继续标为时间不确定"]
+  },
+  "sources": [
+    {"key": "fr_oxbryta", "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor", "publisher": "Federal Register（FDA）", "title": "Global Blood Therapeutics; Withdrawal of Approval of New Drug Application for OXBRYTA (Voxelotor) Tablets, 300 mg and 500 mg and OXBRYTA Tablet for Suspension, 300 mg", "doc_type": "official", "pub_date": "2026-11-30", "access": "read", "locator": "91 FR 77164–77165；DATES 段；SUPPLEMENTARY INFORMATION 第 1–3 段；页脚“Filed 11-27-26; 8:45 am”"}
+  ],
+  "events": [
+    {
+      "key": "oxbryta-nda-withdrawal",
+      "title": "FDA 撤销 Oxbryta（voxelotor）两项 NDA 批准，2026-11-30 起在州际商业中分销即属违法",
+      "summary": "Pfizer 子公司 Global Blood Therapeutics 应 FDA 建议自愿申请撤销；FDA 认定无法找到获益大于风险的人群（血管闭塞危象与死亡风险）。原为加速批准，用于镰状细胞病。",
+      "event_date": {"date": "2026-11-30", "kind": "published"},
+      "policy_status": "final",
+      "evidence": "A",
+      "impact": 3,
+      "topics": ["FDA 批准", "Medicaid PDL", "PBM 处方集"],
+      "channels": ["Medicaid", "Commercial", "Medicare Part D", "药房福利"],
+      "audiences": ["Market Access/Payer 团队", "Trade/渠道与分销", "患者服务/Hub", "医学事务"],
+      "companies": ["Pfizer", "Global Blood Therapeutics"],
+      "products": ["Oxbryta"],
+      "payers": ["州 Medicaid", "PBM"],
+      "key_dates": [
+        {"kind": "announced", "date": "2026-11-27", "label": "Federal Register 公开查阅归档（Filed 11-27-26 8:45 am）", "source_keys": ["fr_oxbryta"]},
+        {"kind": "published", "date": "2026-11-30", "label": "Federal Register 刊登（91 FR 77164）", "source_keys": ["fr_oxbryta"]},
+        {"kind": "effective", "date": "2026-11-30", "label": "两项 NDA 批准撤销生效", "status": "final", "source_keys": ["fr_oxbryta"]}
+      ],
+      "changes": [
+        {"key": "withdrawn", "date": "2026-11-30", "type": "new", "published_at": "2026-11-30T11:00:00Z", "summary": "FDA 公告撤销 NDA 213137 与 NDA 216157 的批准。", "from": "加速批准在册：NDA 213137（片剂 500 mg，2019-11-25；300 mg 于 2023-08-18 补充批准）、NDA 216157（混悬用片 300 mg，2021-12-17）", "to": "两项 NDA 批准自 2026-11-30 撤销；无批准申请的州际分销属违法", "source_keys": ["fr_oxbryta"], "changes_judgment": true}
+      ],
+      "claims": [
+        {"key": "c1", "text": "批准于 2026-11-30 撤销。", "kind": "fact", "source_keys": ["fr_oxbryta"], "locator": "91 FR 77164，DATES 段"},
+        {"key": "c2", "text": "2026-07-02 FDA 告知公司：经颅多普勒血流速度的小幅降低不足以抵消血管闭塞危象与死亡风险，并建议自愿撤销。", "kind": "fact", "source_keys": ["fr_oxbryta"], "locator": "91 FR 77165，SUPPLEMENTARY INFORMATION 第 2 段"},
+        {"key": "c3", "text": "公司 2026-07-31 提出撤销申请并放弃加速撤销程序，但仍认为对成人与青少年获益风险为正。", "kind": "fact", "source_keys": ["fr_oxbryta"], "locator": "91 FR 77165，第 3 段"},
+        {"key": "c4", "text": "撤销后无批准申请的州际分销违法（FD&C Act 505(a)、301(d)）。", "kind": "fact", "source_keys": ["fr_oxbryta"], "locator": "91 FR 77165，末段"},
+        {"key": "c5", "text": "通知未说明产品此前是否仍在市场上供货；本次未核实实际供货与各计划处方集现状。", "kind": "open", "source_keys": ["fr_oxbryta"], "locator": "—"},
+        {"key": "c6", "text": "各州 Medicaid PDL、PBM 处方集与 CMS 药品数据中的 Oxbryta 条目预计需下架处理（推断）。", "kind": "inference", "source_keys": ["fr_oxbryta"], "locator": "—"}
+      ],
+      "analysis": {
+        "fact": "FDA 于 2026-11-30 撤销 Oxbryta 两项 NDA，91 FR 77164–77165。",
+        "prior": "两项 NDA 以加速批准在册，附确证性研究要求（HOPE Kids 2）。",
+        "baseline_verified": true,
+        "delta": "从“加速批准在册”变为“批准撤销、不得州际分销”。",
+        "mechanism": "批准撤销 → NDC 失去合法分销基础 → 计划需从处方集与 PDL 中移除，药房与专科药房停止配药，患者需转用其他镰状细胞病治疗。",
+        "implication": "镰状细胞病领域在 Medicaid（患者集中渠道）中的竞品与替代疗法 PA 量可能变化；Hub 需处理在治患者转换（推断，未核实当前供货状态）。",
+        "next_check": "核对 CMS Medicaid Drug Rebate Program 产品数据中 Oxbryta NDC 的终止日期；抽查 2–3 个州 Medicaid PDL 与主要 PBM 处方集的更新。",
+        "discussion": "加速批准药物在确证研究失败后，对 Medicaid 预算与患者可及性的冲击应由谁承担？"
+      },
+      "uncertainty": {
+        "known": "撤销生效日与原因来自 Federal Register 原文。",
+        "missing": "当前是否仍有供货与在治患者；各 payer 下架时间表。",
+        "decision_at_risk": "镰状细胞病产品的 Medicaid 与商业渠道预测、Hub 转换支持。",
+        "next_doc": {"agency": "CMS", "document": "Medicaid Drug Rebate Program Product Data（Oxbryta NDC termination date）"}
+      },
+      "misread": "这是批准撤销（法律状态），不是新的安全召回公告；通知本身没有说明市场供货现状。"
+    },
+    {
+      "key": "uhc-dec-2026-bulletin",
+      "revision_note": "R02 截止（11:30 ET）复核：索引页仍只显示日期，发布时刻仍无法证明。",
+      "claims": [
+        {"key": "c5", "text": "R02 复核（2026-12-01）：UHC 索引页显示“Last Published 12.01.2026”，无时刻；对 07:00 与 11:30 两个截止均标为时间不确定。", "kind": "open", "source_keys": ["uhc_dec"], "locator": "UHC 商业保险政策索引页"}
+      ]
+    }
+  ]
+}

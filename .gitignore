@@ -1,0 +1,7 @@
+qa/
+*.zip
+.DS_Store
+START_HERE*
+run_manifest.json
+source/site/dist/
+.claude/

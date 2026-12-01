@@ -1,0 +1,113 @@
+{
+  "run_id": "watch-20261201T220458-7966",
+  "trigger": "manual",
+  "started_at": "2026-12-01T22:04:58.452Z",
+  "window": {
+    "from": "2026-12-01T16:30:00Z",
+    "to": "2026-12-01T22:04:58.452Z"
+  },
+  "sources": [
+    {
+      "id": "fr-cms",
+      "label": "Federal Register：CMS 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 0 份；已知/重复 0；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-fda",
+      "label": "Federal Register：FDA 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 0 份；已知/重复 0；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-hrsa",
+      "label": "Federal Register：HRSA 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 0 份；已知/重复 0；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-public-inspection",
+      "label": "Federal Register 公开查阅（次日刊登文件）",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 5 份；已知/重复 0；规则判定无关 5；新增待核实 0"
+    },
+    {
+      "id": "fda-novel-2026",
+      "label": "FDA Novel Drug Approvals 2026 表",
+      "status": "baseline",
+      "model_calls": 0,
+      "detail": "首次抓取：只记录基线，不算新进展"
+    },
+    {
+      "id": "uhc-commercial-bulletins",
+      "label": "UHC 商业保险医疗政策公告索引",
+      "status": "baseline",
+      "model_calls": 0,
+      "detail": "首次抓取：只记录基线，不算新进展"
+    },
+    {
+      "id": "cms-mfp-page",
+      "label": "CMS Selected Drugs and Negotiated Prices 页面",
+      "status": "baseline",
+      "model_calls": 0,
+      "detail": "首次抓取：只记录基线，不算新进展"
+    },
+    {
+      "id": "cms-4215f-timeline",
+      "label": "CMS IPAY 2029 时间表 PDF",
+      "status": "baseline",
+      "model_calls": 0,
+      "detail": "首次抓取：只记录基线，不算新进展"
+    },
+    {
+      "id": "esi-npf-2027-exclusions",
+      "label": "Express Scripts 2027 NPF 排除清单 PDF",
+      "status": "baseline",
+      "model_calls": 0,
+      "detail": "首次抓取：只记录基线，不算新进展"
+    },
+    {
+      "id": "ms-medicaid-pdl-notice",
+      "label": "Mississippi Medicaid PDL 变更通知 PDF",
+      "status": "baseline",
+      "model_calls": 0,
+      "detail": "首次抓取：只记录基线，不算新进展"
+    },
+    {
+      "id": "dexcom-cvs-notice",
+      "label": "Dexcom：CVS Caremark/Aetna 处方集变更通知",
+      "status": "baseline",
+      "model_calls": 0,
+      "detail": "首次抓取：只记录基线，不算新进展"
+    }
+  ],
+  "counts": {
+    "new": 0,
+    "substantive": 0,
+    "repeat": 0,
+    "pending": 0
+  },
+  "model_usage": {
+    "model": "无（规则引擎）",
+    "reasoning_effort": "不适用",
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "gaps": [],
+  "status": "success",
+  "last_complete_cutoff": "2026-12-01T22:04:58.452Z",
+  "ingest": null,
+  "finished_at": "2026-12-01T22:05:00.648Z",
+  "totals": {
+    "events": 22,
+    "sources": 34,
+    "claims": 82,
+    "changes": 28,
+    "revisions": 28
+  }
+}

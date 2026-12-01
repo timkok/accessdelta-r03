@@ -1,0 +1,88 @@
+id,event_id,kind,text,locator,source_ids
+CLM-e0be20eb,EVT-04093c01,fact,最终规则于 2026-12-05 生效。,事实表正文,SRC-295fe9d7
+CLM-8c3cce49,EVT-04093c01,fact,IPAY 2029 及以后，CMS 最多选择 20 个 Part D 和/或 Part B 药品。,Selection 段,SRC-295fe9d7
+CLM-a97e9b17,EVT-04093c01,fact,小型生物技术药临时价格下限（Temporary Floor）新适用于 IPAY 2029 与 2030。,Small Biotech 段,SRC-295fe9d7
+CLM-99264400,EVT-04093c01,fact,2029 年及以后的 MFP 生效政策计划在 2027 年通过规则制定写入法规。,MFP effectuation 段,SRC-295fe9d7
+CLM-b04e2135,EVT-04093c01,fact,Federal Register 2026-22792 于 2026-11-09 刊登，RIN 0938-AV90，法规 2026-12-05 生效。,DATES 段,SRC-8f10ce58
+CLM-5e18f800,EVT-0e30ea05,fact,Intravenous Iron Replacement Therapy (Injectafer & Monoferric) 政策 Revised，2026-12-01 生效。,Medical Benefit Drug Policy Updates 表,SRC-0302e41f
+CLM-73b90bf8,EVT-0e30ea05,fact,Genglycos（pariglasgene brecaparvovec）与 Pasatru（garetosmab）为 New 政策，2026-12-01 生效。,同上,SRC-0302e41f
+CLM-6254fdc7,EVT-0e30ea05,open,IV 铁剂修订细节未读。,—,SRC-0302e41f
+CLM-792c8def,EVT-1c683b0d,fact,CY2027 对 340B 采购药品按 ASP−28% 支付。,340B-Acquired Drugs 段,SRC-77eba3a4
+CLM-d9dd9897,EVT-1c683b0d,fact,首年减少 Original Medicare 药品支付约 43.5 亿美元、受益人药品支付约 11 亿美元；按法律以预算中性方式提高非药品服务支付。,340B-Acquired Drugs 段,SRC-77eba3a4
+CLM-d326ca92,EVT-1c683b0d,fact,340B 补救抵扣自 CY2027 由 0.5% 提至 2%，直至累计 78 亿美元（预计 CY2031）。,Remedy offset 段,SRC-77eba3a4
+CLM-40a54b6f,EVT-1c683b0d,fact,新增 8 个肉毒毒素注射代码需事前授权。,Prior Authorization 段,SRC-77eba3a4
+CLM-33ac7f1c,EVT-1c683b0d,inference,事实表未写明规则生效日；按 OPPS 惯例以 2027-01-01 为支付年度起点（推断）。,—,SRC-77eba3a4
+CLM-2ff04e11,EVT-2f213c6b,fact,Weight Loss 类排除 ZEPBOUND KWIKPENS 与 ZEPBOUND VIALS；替代品为 liraglutide、FOUNDAYO、WEGOVY HD、WEGOVY PENS、WEGOVY TABLETS、ZEPBOUND PENS。,Weight Loss 行,SRC-2962c1ea
+CLM-7b5979b1,EVT-2f213c6b,fact,HUMIRA 及多个 adalimumab 生物类似药被排除，首选 adalimumab-adaz、adalimumab-adbm（Boehringer Ingelheim 与 Quallent）、SIMLANDI、adalimumab-ryvk（Teva）。,Adalimumab Products for Inflammatory Conditions 行,SRC-2962c1ea
+CLM-ff8ac267,EVT-2f213c6b,fact,STELARA SC/IV 与多个 ustekinumab 生物类似药被排除，首选 ustekinumab-ttwe（Quallent）等。,Ustekinumab Products 行,SRC-2962c1ea
+CLM-9519c807,EVT-2f213c6b,fact,CGM：EVERSENSE 365 被排除；DEXCOM G6/G7 与 FREESTYLE LIBRE 为首选。,Continuous Glucose Monitoring Systems 行,SRC-2962c1ea
+CLM-5bf92e61,EVT-2f213c6b,fact,不是所有 Express Scripts 客户都使用 NPF；具体计划可能不同。,首页说明段,SRC-2962c1ea
+CLM-466bafb5,EVT-2f213c6b,open,该清单与 2026 年版的逐项差异未比对（未取得 2026 版原文）。,—,SRC-2962c1ea
+CLM-fa25df28,EVT-47b03645,fact,Benlysta、Gazyva、Leqvio、Oncology Medication Clinical Coverage、Ophthalmologic VEGF Inhibitors、White Blood Cell Colony Stimulating Factors 等政策“Revised”，2027-01-01 生效。,Medical Benefit Drug Policy Updates 表,SRC-fe113e04
+CLM-61f12c49,EVT-47b03645,fact,按公告定义，“Revised”表示临床覆盖标准已有修改；“Updated”表示标准未改。,Policy Update Classifications,SRC-fe113e04
+CLM-754b7bb7,EVT-47b03645,open,各项修订的具体条款（如 VEGF 抑制剂是否改变首选/阶梯顺序）需完整版公告确认。,Quick View 未含细则,SRC-fe113e04
+CLM-9f052d57,EVT-47b03645,inference,WBC CSF 与 VEGF 类政策修订常涉及生物类似药首选顺序（推断，未核实）。,—,SRC-fe113e04
+CLM-6f956b37,EVT-47b03645,open,R02 复核（2026-12-01）：UHC 索引页显示“Last Published 12.01.2026”，无时刻；对 07:00 与 11:30 两个截止均标为时间不确定。,UHC 商业保险政策索引页 Bulletin 列表,SRC-115a30d3
+CLM-3ab5d218,EVT-527c05a8,fact,2026-12-10 为 IPAY 2029 生物类似药初始延迟请求截止日。,Key dates 列表第 3 条,SRC-a0a8afe9
+CLM-67673aa7,EVT-527c05a8,fact,2027-02-01 前 CMS 公布最多 20 个入选药及前 30 名谈判候选药。,Key dates 列表,SRC-a0a8afe9
+CLM-aa3d3dbf,EVT-57f964eb,fact,批准于 2026-11-30 撤销。,91 FR 77164，DATES 段,SRC-22b03aae
+CLM-77301296,EVT-57f964eb,fact,2026-07-02 FDA 告知公司：经颅多普勒血流速度的小幅降低不足以抵消血管闭塞危象与死亡风险，并建议自愿撤销。,91 FR 77165，SUPPLEMENTARY INFORMATION 第 2 段,SRC-22b03aae
+CLM-7815f9fa,EVT-57f964eb,fact,公司 2026-07-31 提出撤销申请并放弃加速撤销程序，但仍认为对成人与青少年获益风险为正。,91 FR 77165，第 3 段,SRC-22b03aae
+CLM-d7c91b51,EVT-57f964eb,fact,撤销后无批准申请的州际分销违法（FD&C Act 505(a)、301(d)）。,91 FR 77165，末段,SRC-22b03aae
+CLM-2706eef4,EVT-57f964eb,fact,Federal Register 通知本身未说明供货状态；FDA 2024-09-26 提示写明厂商自愿撤市、停止分销，Pfizer 2026-08-04 信件（企业披露）称产品仍在全球撤市状态。,FDA 提示第 1–2 段；Pfizer 信脚注 *Background,SRC-a4930946; SRC-31b7433a
+CLM-b68f163e,EVT-57f964eb,inference,Medicaid PDL、PBM 处方集与 CMS 药品数据中的残留 Oxbryta 条目预计按“批准撤销”做终止清理；对在治患者的直接影响应已在 2024-09 发生（推断）。,—,SRC-22b03aae; SRC-a4930946
+CLM-75c57f8e,EVT-57f964eb,fact,FDA（2024-09-26）：Oxbryta 由厂商自愿撤市；医生应停止处方，患者应与医生讨论停药并改用其他疗法。,[9/26/2024] 第 1 段,SRC-a4930946
+CLM-79bd0aa2,EVT-57f964eb,fact,企业披露（Pfizer，2026-08-04）：基于与 FDA 的沟通，在美国已没有让 Oxbryta 重新上市的可行路径。监管机构原文是 Federal Register 通知；此条只是公司说法。,第 2 段,SRC-31b7433a
+CLM-bd7f4d78,EVT-57f964eb,fact,最早可证明的公开时间：2026-11-27 08:45 ET（Federal Register 公开查阅归档）；刊登日 2026-11-30；撤销生效日 2026-11-30。,页脚“[FR Doc. 2026-24166 Filed 11-27-26; 8:45 am]”；DATES 段,SRC-22b03aae
+CLM-f2b035d8,EVT-5f06009b,fact,13 个药品的 MFP 自 2028-01-01 起适用。,第 1 页首段,SRC-f5274f15
+CLM-2e0b2260,EVT-5f06009b,fact,若 2025 年即按协议价计算，净节省约 92 亿美元（约 45%）；计入 Manufacturer Discount Program 后约 55 亿美元（约 33%）。,“Estimated Medicare Net Savings in 2025”,SRC-f5274f15
+CLM-7ef11bf7,EVT-5f06009b,fact,Trulicity 30 日供应 MFP 为 $150，2025 年 Medicare 毛成本 $965（-84%）；Tradjenta 再谈判价 $81（原 $469，-83%）。,第 3 页价格表 Trulicity 行、Tradjenta 行（单位：30 日供应；价格适用 CY 2028；对比列为 CY2025 Medicare 毛成本）,SRC-f5274f15
+CLM-d12b25a0,EVT-5f06009b,fact,4 个 Part B 药品 2025 年涉及约 12 万名受益人、33 亿美元 Part B 药费；13 个 Part D 药品涉及约 140 万人、223 亿美元毛费用。,“Overall Medicare Spending and Out-of-Pocket Spending in 2025”,SRC-f5274f15
+CLM-bc8ec87a,EVT-5f06009b,fact,Xeljanz/Xeljanz XR 与 Xolair 因仿制药/生物类似药已真实上市而不适用 MFP；Botox 依 AbbVie v. HHS 法院令暂不按入选药处理，诉讼仍在进行。,脚注 1–2,SRC-f5274f15
+CLM-944aaba8,EVT-5f06009b,inference,MFP 降幅是相对 Medicare 毛成本（gross cost），不是相对净价；对商业渠道无直接法律效力。,表注“Gross costs … represent the total Medicare Part B and Part D expenditures”,SRC-f5274f15
+CLM-7603cf00,EVT-5f06009b,open,表中哪 4 个属于 Part B 药品，事实表未逐一标注。,第 1 页,SRC-f5274f15
+CLM-5caea79d,EVT-5f06009b,open,事实表价格是药品级“30 日供应”价格；Trulicity 各规格（每周笔剂）按 NDC 的 MFP 需查 CMS MFP 数据文件，本次未打开，不能据此推出某一规格的单价。,第 3 页列标题“Agreed to Negotiated Price for 30-day Supply for CY 2028”,SRC-f5274f15
+CLM-1b1211eb,EVT-5f06009b,inference,−84% 是相对 CY2025 Medicare 毛成本（未扣返利）的降幅，不等于相对净价的降幅；实际支付、患者自付与销量变化本次均无法证明（推断）。,第 3 页表注“Gross costs … based on a 30-day supply using CY 2025 Medicare prescription fills”,SRC-f5274f15
+CLM-47dafd9b,EVT-846a19a3,fact,变更 2027-01-01 生效，待 P&T 委员会、DOM 与执行主任批准。,第 1 页开头,SRC-391fce0b
+CLM-510daeb7,EVT-846a19a3,fact,Humira 列为新非首选；adalimumab-adaz、adalimumab-adbm（仅 BI NDC）、adalimumab-fkjp 列为新首选。,Cytokine & CAM Antagonists 行,SRC-391fce0b
+CLM-b9b94649,EVT-846a19a3,fact,Jardiance、Trelegy Ellipta、Saxenda、Xeljanz IR 列为新非首选。,第 2–3 页 NEW NON-PREFERRED,SRC-391fce0b
+CLM-69c964ce,EVT-846a19a3,fact,新设 Spinal Muscular Atrophy PDL 类别：Evrysdi、Itvisma、Spinraza、Zolgensma 首选。,第 2 页,SRC-391fce0b
+CLM-894d9847,EVT-846a19a3,inference,Trelegy 2027 年有 Medicare MFP，但 MFP 不适用于 Medicaid；Medicaid 首选状态取决于州补充回扣（推断）。,—,SRC-391fce0b; SRC-ae6524c6
+CLM-81950941,EVT-85d3bbe9,fact,试点 2027-01-01 生效，适用 IPAY 2026 与 2027 入选药品在各自价格适用期内；厂商计划须于 2026-08-24 前提交。,DATES 段,SRC-09a08b45
+CLM-89760ae3,EVT-85d3bbe9,open,已批准计划：Enbrel、Otezla、Xtandi、Farxiga、Breo、Trelegy、Ibrance；Novo Nordisk 不参与。,HRSA 页面 403，仅检索摘要,SRC-77afd975
+CLM-c31adb16,EVT-86fe8afb,fact,受影响处方集设计将从 Dexcom 独家覆盖改为 Abbott FreeStyle Libre 独家覆盖，2027 年起。,页面正文,SRC-62e32cd3
+CLM-d910b888,EVT-86fe8afb,fact,Dexcom 现有覆盖维持至 2026-12-31；Dexcom 引导患者走医疗福利 DME 渠道。,页面正文,SRC-62e32cd3
+CLM-96c9d0d5,EVT-86fe8afb,open,哪些 CVS/Aetna 计划设计受影响、例外流程如何，未披露。,—,SRC-62e32cd3
+CLM-2865422e,EVT-ad590d58,fact,"AHCCCS 页面列出“Preferred Drug Changes - Effective January 1, 2027”。","October 7, 2026 P&T 区块",SRC-96c176ff
+CLM-d2bd47d3,EVT-ad590d58,open,具体药品变化未知。,xlsx 附件未打开,SRC-96c176ff
+CLM-4b8edfae,EVT-b582b325,fact,MFN 协议为逐家企业自愿谈判，非法定。,检索摘要,SRC-e154f36a
+CLM-e7b34dd9,EVT-b582b325,open,政府可能寻求将 MFN 写入法律。,付费墙，未读,SRC-554661fc
+CLM-5036b161,EVT-b6b574d7,fact,FDA 新药表最新条目为 Ekitna，11/24/2026；页脚 Content current as of 11/24/2026。,第 57 行,SRC-7502221b
+CLM-08ce66b1,EVT-b6b574d7,fact,Wilserdly 在新药表中日期为 11/16/2026，适应症为 ER+/HER2−、ESR1 突变晚期或转移性乳腺癌。,第 51 行,SRC-7502221b
+CLM-e26a6e05,EVT-b6b574d7,inference,11-23 FDA 早期乳腺癌激素疗法公告与 11-16 新药表条目应为同一分子的两次不同行动（推断）。,—,SRC-7502221b; SRC-bbd7b13c
+CLM-18588021,EVT-b902b34f,fact,Amgen 将于 2028-10-01 在美上市 ABP 206，以 FDA 批准为前提。,副标题与第 1 段,SRC-73e79a2c
+CLM-c21db338,EVT-b902b34f,fact,ABP 206 BLA 已提交并受理，FDA 预计 2026 年底前行动。,第 1 段,SRC-73e79a2c
+CLM-bfb1a55c,EVT-b902b34f,fact,和解条款保密。,第 2 段,SRC-73e79a2c
+CLM-9d47582a,EVT-b902b34f,inference,2028-10 上市日落在 2027-02-01 选药日后两年内，理论上可支持 IPAY 2029 的生物类似药延迟请求；是否提交未披露。,时间表 12-10 条；8-K 第 1 段,SRC-a0a8afe9; SRC-73e79a2c
+CLM-eef05288,EVT-b902b34f,open,Opdivo 是否满足 IPAY 2029 谈判资格与支出排名，需待 CMS 公布。,2027-02-01 条,SRC-a0a8afe9
+CLM-5b18c083,EVT-bc01e2df,fact,自 2027-01-01 起强制按季度向 Part D 340B 数据库报告，首次截止 2027-09-30。,AHA 新闻摘要（未核原文）,SRC-79793f93
+CLM-e4b97c11,EVT-bc01e2df,inference,该数据库可帮助识别 Part D 中 340B 与 IRA MFP 的重复折扣（推断）。,—,SRC-79793f93
+CLM-0b47093a,EVT-c35f764d,fact,GUARD 最终规则尚未在 Federal Register 刊登（截至研究截止未见）。,检索摘要,SRC-c292bf29
+CLM-e2810733,EVT-c35f764d,open,OIRA 收到时间说法分别为“10 月未刊登”与“6 月 15 日收到”。,检索摘要（来源冲突）,SRC-c292bf29
+CLM-3985cc9c,EVT-c9d3c3a9,fact,PBM 及其关联方就 Part D 药品利用相关服务所获报酬受新要求约束，违规需向 CMS 返还（disgorgement）。,Section 6224 段,SRC-dccc25d8
+CLM-0345225e,EVT-c9d3c3a9,fact,对 ≤100% FPL 的完全双重资格者，仿制药共付自 2028-01-01 起计划年度由 $1 降至 $0。,Section 6219 段,SRC-dccc25d8
+CLM-f141836f,EVT-c9d3c3a9,fact,意见须在 2026-12-15 美东 17:00 前提交（Federal Register 原文）。此前按 60 天推算的 12-19 有误。,DATES 段,SRC-7a407d28
+CLM-e5fa7dd3,EVT-db5e9081,fact,最终节省估算约 4.4 亿美元（拟议为 119 亿美元），开始日推迟至 2027-01-01。,检索摘要（二手）,SRC-9d87b2ec
+CLM-116490bd,EVT-db5e9081,open,PhRMA 已起诉或将起诉的说法未经核实。,检索摘要,SRC-c292bf29
+CLM-d4d9ed5a,EVT-db5e9081,fact,GLOBE 为 §1115A 下的强制性 Medicare 支付模型，测试以替代方法计算部分单独付费 Part B 药品的通胀回扣金额；法规 2026-11-30 生效。,Abstract；DATES,SRC-6389f819
+CLM-b07ecd1a,EVT-e25330c3,fact,Bridge 覆盖期 2026-07-01 至 2027-12-31（原定 2026-12-31）。,Bridge 段,SRC-9ace4c07
+CLM-08be30fa,EVT-e25330c3,fact,Bridge 共付 $50/月，不计入免赔额与自付上限；厂商净价 $245/月。,Bridge 段,SRC-9ace4c07
+CLM-950ce4c9,EVT-e25330c3,fact,Bridge 覆盖 Zepbound 仅限 KwikPen，不含单剂量瓶/笔。,Bridge 段,SRC-9ace4c07
+CLM-73785489,EVT-e25330c3,open,参加 Medicaid BALANCE 的州名单与各州启动月份未核实。,—,SRC-9ace4c07
+CLM-82c45976,EVT-e7500168,fact,IPAY 2027 的 15 个药品 MFP 自 2027-01-01 起适用。,IPAY 2027 段（页面摘要读取）,SRC-ae6524c6
+CLM-04049b44,EVT-e7500168,fact,Tradjenta 在 2028 再谈判，2028 年价格将变为 $81/30 日。,谈判价格表,SRC-f5274f15
+CLM-fc3d3e2a,EVT-f570e742,fact,文件号 2026-23960，91 FR 76314–76587，2026-11-25 刊登。,文首,SRC-20e19a9a
+CLM-195fa0ef,EVT-f570e742,fact,意见须在 2027-01-19 美东 17:00 前提交（Federal Register API comments_close_on = 2027-01-19）。,DATES 段,SRC-1403bbee; SRC-20e19a9a
+CLM-90bdf912,EVT-f570e742,fact,"拟要求 Defined Standard 福利计划采用单一层级结构（§§423.100, 423.120, 423.2267）。",Section II.B（镜像页摘要，非逐字核读）,SRC-20e19a9a
+CLM-61c0d4cb,EVT-f570e742,fact,拟为增强型（EA）Part D 计划设 15% 价值阈值，并调整 PDP 间“实质差异”判定。,Section II.C、II.D（镜像页摘要）,SRC-20e19a9a
+CLM-06f8ae05,EVT-f570e742,open,规则全文中是否含年中处方集变更、生物类似药替换或 PBM 条款，未能全部核读。,约 22 万字符之后未读,SRC-20e19a9a

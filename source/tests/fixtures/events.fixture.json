@@ -1,0 +1,436 @@
+{
+ "note": "合成测试夹具；不得混入正式研究数据",
+ "events": [
+  {
+   "key": "FX-BACKFILL",
+   "id": "FX-FX-BACKFILL",
+   "title": "[测试夹具] FX-BACKFILL",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11-20"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-11-20",
+     "type": "new",
+     "summary": "历史事件今天才录入",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-OLD-UPDATED",
+   "id": "FX-FX-OLD-UPDATED",
+   "title": "[测试夹具] FX-OLD-UPDATED",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-10-01"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-10-01",
+     "type": "new",
+     "summary": "原始事件",
+     "recorded_at": "2026-10-02T00:00:00Z",
+     "source_ids": []
+    },
+    {
+     "date": "2026-12-01",
+     "type": "substantive",
+     "summary": "今天经证实的实质变化",
+     "from": "拟议",
+     "to": "定案",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-TIME-UNKNOWN",
+   "id": "FX-FX-TIME-UNKNOWN",
+   "title": "[测试夹具] FX-TIME-UNKNOWN",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-12-01"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-12-01",
+     "type": "new",
+     "time_unverified": true,
+     "summary": "发布时刻未知",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-POSTCUTOFF",
+   "id": "FX-FX-POSTCUTOFF",
+   "title": "[测试夹具] FX-POSTCUTOFF",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-12-01"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-12-01",
+     "type": "new",
+     "published_at": "2026-12-01T17:05:00Z",
+     "summary": "截止后发布",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-EDGE-OUT",
+   "id": "FX-FX-EDGE-OUT",
+   "title": "[测试夹具] FX-EDGE-OUT",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11-24"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-11-24",
+     "type": "new",
+     "summary": "窗口前一天",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-EDGE-IN",
+   "id": "FX-FX-EDGE-IN",
+   "title": "[测试夹具] FX-EDGE-IN",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11-25"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-11-25",
+     "type": "new",
+     "summary": "窗口第一天",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-FUTURE",
+   "id": "FX-FX-FUTURE",
+   "title": "[测试夹具] FX-FUTURE",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-12-02"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-12-02",
+     "type": "new",
+     "summary": "未来",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-MAIN",
+   "id": "FX-FX-MAIN",
+   "title": "[测试夹具] FX-MAIN",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11-26"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-11-26",
+     "type": "new",
+     "summary": "主事件",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    },
+    {
+     "date": "2026-11-26",
+     "type": "repeat",
+     "summary": "媒体甲转载",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    },
+    {
+     "date": "2026-11-27",
+     "type": "repeat",
+     "summary": "媒体乙转载",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    },
+    {
+     "date": "2026-11-28",
+     "type": "repeat",
+     "summary": "媒体丙转载",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-MONTH",
+   "id": "FX-FX-MONTH",
+   "title": "[测试夹具] FX-MONTH",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [
+    {
+     "date": "2026-11",
+     "type": "new",
+     "summary": "仅知月份",
+     "recorded_at": "2026-12-01T15:00:00Z",
+     "source_ids": []
+    }
+   ],
+   "key_dates": [],
+   "claims": []
+  },
+  {
+   "key": "FX-FINAL",
+   "id": "FX-FX-FINAL",
+   "title": "[测试夹具] FX-FINAL",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11-10"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [],
+   "key_dates": [
+    {
+     "kind": "announced",
+     "date": "2026-11-10",
+     "label": "公告"
+    },
+    {
+     "kind": "effective",
+     "date": "2026-12-20",
+     "status": "final",
+     "label": "定案生效"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "key": "FX-PROPOSED",
+   "id": "FX-FX-PROPOSED",
+   "title": "[测试夹具] FX-PROPOSED",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11-05"
+   },
+   "policy_status": "proposed",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [],
+   "key_dates": [
+    {
+     "kind": "comment_close",
+     "date": "2026-12-15",
+     "status": "proposed",
+     "estimated": true,
+     "label": "拟议规则意见截止（预计）"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "key": "FX-TODAY-EFF",
+   "id": "FX-FX-TODAY-EFF",
+   "title": "[测试夹具] FX-TODAY-EFF",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11-01"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [],
+   "key_dates": [
+    {
+     "kind": "effective",
+     "date": "2026-12-01",
+     "status": "final",
+     "label": "今日生效"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "key": "FX-MONTHDATE",
+   "id": "FX-FX-MONTHDATE",
+   "title": "[测试夹具] FX-MONTHDATE",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-10-15"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [],
+   "key_dates": [
+    {
+     "kind": "effective",
+     "date": "2027-01",
+     "status": "final",
+     "label": "仅知 2027 年 1 月"
+    }
+   ],
+   "claims": []
+  },
+  {
+   "key": "FX-PAYYEARS",
+   "id": "FX-FX-PAYYEARS",
+   "title": "[测试夹具] FX-PAYYEARS",
+   "summary": "合成测试数据，与正式研究隔离",
+   "event_date": {
+    "date": "2026-11-01"
+   },
+   "policy_status": "final",
+   "evidence": "A",
+   "impact": 3,
+   "topics": [],
+   "audiences": [],
+   "companies": [],
+   "products": [],
+   "payers": [],
+   "changes": [],
+   "key_dates": [
+    {
+     "kind": "payment_start",
+     "date": "2027-01-01",
+     "status": "final",
+     "label": "2027 价格适用"
+    },
+    {
+     "kind": "payment_start",
+     "date": "2028-01-01",
+     "status": "final",
+     "label": "2028 价格适用"
+    }
+   ],
+   "claims": []
+  }
+ ]
+}

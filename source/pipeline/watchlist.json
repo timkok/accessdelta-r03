@@ -1,0 +1,26 @@
+{
+  "note": "Daily watch sources. All checks are rule-based programs (0 model tokens). Edit to add sources.",
+  "relevance_regex": "drug|pharmac|Part D|Part B|Medicaid|Medicare|340B|biosimilar|biological product|New Drug Application|Withdrawal of Approval|negotiat|formulary|prescription|rebate|reimburse|payment|average sales price",
+  "exclude_regex": "Information Collection|Medical Devices|Debarment|Color Additive|Animal Drug|Vaccine Injury|Provider Enrollment Application Fee|Food Canning",
+  "fr_known_docs": {
+    "2026-23960": "cy2028-ma-partd-proposed-rule",
+    "2026-21420": "caa2026-pbm-partd-proposed-rule",
+    "2026-22792": "negotiation-final-rule-4215f",
+    "2026-20281": "globe-model-final",
+    "2026-15633": "340b-rebate-pilot-2027",
+    "2026-24166": "oxbryta-nda-withdrawal"
+  },
+  "sources": [
+    {"id": "fr-cms", "kind": "fr_documents", "agency": "centers-for-medicare-medicaid-services", "label": "Federal Register：CMS 文件"},
+    {"id": "fr-fda", "kind": "fr_documents", "agency": "food-and-drug-administration", "label": "Federal Register：FDA 文件"},
+    {"id": "fr-hrsa", "kind": "fr_documents", "agency": "health-resources-and-services-administration", "label": "Federal Register：HRSA 文件"},
+    {"id": "fr-public-inspection", "kind": "fr_public_inspection", "label": "Federal Register 公开查阅（次日刊登文件）"},
+    {"id": "fda-novel-2026", "kind": "fda_novel_table", "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026", "label": "FDA Novel Drug Approvals 2026 表"},
+    {"id": "uhc-commercial-bulletins", "kind": "uhc_bulletin_index", "url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/commercial-medical-drug-policies.html", "label": "UHC 商业保险医疗政策公告索引"},
+    {"id": "cms-mfp-page", "kind": "hash_diff", "url": "https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices", "event_key": "ipay2028-negotiated-prices", "label": "CMS Selected Drugs and Negotiated Prices 页面"},
+    {"id": "cms-4215f-timeline", "kind": "hash_diff", "url": "https://www.cms.gov/files/document/negotiation-program-final-rule-timeline.pdf", "event_key": "ipay2029-cycle-deadlines", "label": "CMS IPAY 2029 时间表 PDF"},
+    {"id": "esi-npf-2027-exclusions", "kind": "hash_diff", "url": "https://www.express-scripts.com/art/open_enrollment/DrugListExclusionsAndAlternatives.pdf", "event_key": "esi-2027-npf-exclusions", "label": "Express Scripts 2027 NPF 排除清单 PDF"},
+    {"id": "ms-medicaid-pdl-notice", "kind": "hash_diff", "url": "https://www.medicaid.ms.gov/sites/dom/files/Pharmacy/MS-PT%20Provider%20Notice%2010272026_FINAL.pdf", "event_key": "ms-medicaid-pdl-2027", "label": "Mississippi Medicaid PDL 变更通知 PDF"},
+    {"id": "dexcom-cvs-notice", "kind": "hash_diff", "url": "https://www.dexcom.com/en-us/cvs-aetna", "event_key": "cvs-aetna-cgm-libre", "label": "Dexcom：CVS Caremark/Aetna 处方集变更通知"}
+  ]
+}

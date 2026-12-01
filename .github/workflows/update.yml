@@ -1,0 +1,43 @@
+name: AccessDelta update
+# Rule-based morning update: watch public sources -> ingest -> build -> tests -> commit -> GitHub Pages.
+# Uses 0 model tokens. Run by hand (workflow_dispatch) or from morning-schedule.yml.
+on:
+  workflow_dispatch:
+    inputs:
+      trigger:
+        description: "Run label"
+        default: manual
+  workflow_call:
+    inputs:
+      trigger:
+        type: string
+        default: schedule
+permissions:
+  contents: write
+concurrency:
+  group: accessdelta-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install pdftotext
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Watch public sources (rule engine, no model calls)
+        working-directory: source
+        run: node pipeline/watch.js --trigger "${{ inputs.trigger || 'manual' }}"
+      - name: Build site and run acceptance tests
+        working-directory: source
+        run: node pipeline/build.js && node tests/run-tests.js
+      - name: Commit data and site
+        run: |
+          git config user.name "accessdelta-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Update $(date -u +%Y-%m-%dT%H:%MZ) (${{ inputs.trigger || 'manual' }})"
+          git push
