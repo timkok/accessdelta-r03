@@ -1,0 +1,447 @@
+{
+  "batch_id": "R03-B004-verification-and-corrections",
+  "collected_at": "2026-12-01T23:55:00Z",
+  "research_cutoff": "2026-12-01T23:55:00Z",
+  "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01",
+    "checked": [
+      "重读 Federal Register 2026-24166 全文（API raw text）",
+      "FDA 2024-09-26 Oxbryta 撤市提示（fda.gov 正文）",
+      "Pfizer 2026-08-04 致镰状细胞病社区信（PDF 正文）",
+      "CMS IPAY 2028 谈判价格事实表 PDF 第 1、3 页（pdftotext）"
+    ],
+    "gaps": [
+      "未打开 CMS MFP 按 NDC 的数据文件（ZIP），按规格的 MFP 未核",
+      "未核 CMS MDRP 产品数据中 Oxbryta NDC 终止日期"
+    ]
+  },
+  "sources": [
+    {
+      "key": "fda_oxbryta_2024",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due",
+      "publisher": "FDA",
+      "title": "FDA is alerting patients and health care professionals about the voluntary withdrawal of Oxbryta from the market due to safety concerns",
+      "doc_type": "official",
+      "pub_date": "2024-09-26",
+      "access": "read",
+      "locator": "[9/26/2024] 正文第 1–3 段"
+    },
+    {
+      "key": "pfizer_oxbryta_2026",
+      "url": "https://static.webfiles.pfizer.com/pfizer.com_voxelotor_aug2026",
+      "publisher": "Pfizer（企业披露）",
+      "title": "Dear Sickle Cell Community（PP-LTV-USA-3561）",
+      "doc_type": "company",
+      "pub_date": "2026-08-04",
+      "access": "read",
+      "locator": "第 2 段；脚注 *Background"
+    },
+    {
+      "key": "uhc_index",
+      "url": "https://www.uhcprovider.com/en/policies-protocols/commercial-policies/commercial-medical-drug-policies.html",
+      "publisher": "UnitedHealthcare",
+      "title": "Commercial Medical & Drug Policies 索引页",
+      "doc_type": "payer",
+      "pub_date": "2026-12-01",
+      "access": "read",
+      "locator": "Medical Policy Update Bulletin 列表（只显示日期，无时刻）"
+    }
+  ],
+  "events": [
+    {
+      "key": "oxbryta-nda-withdrawal",
+      "revision_kind": "substantive",
+      "revision_note": "R03 更正：重读原文并补查 FDA 2024 撤市提示与 Pfizer 2026 信件——产品自 2024-09 已撤市，R02 关于“Hub 需处理在治患者转换、PA 量变化”的推断不成立；影响由 3 降为 2；补原文深链、最早公开时间与旧版对照。",
+      "impact": 2,
+      "title": "FDA 撤销 Oxbryta（voxelotor）两项 NDA 批准，2026-11-30 生效：2024 年 9 月撤市后的法律收尾",
+      "summary": "FDA 应 Pfizer 子公司 Global Blood Therapeutics 申请（FDA 2026-07 建议）撤销两项加速批准 NDA。产品早在 2024-09-26 已由厂商自愿全球撤市；本次让“无批准不得州际分销”成为法律状态，商业上是数据与合同清理，不是新的供货中断。",
+      "why_today": "近 7 天唯一有监管机构原文、旧新条件都能写清的已核实变化：法律状态 11-30 最终关闭。商业冲击早在 2024-09 撤市时发生，今天要做的是 NDC、返利与处方集残留条目的清理。",
+      "changes": [
+        {
+          "key": "withdrawn",
+          "date": "2026-11-30",
+          "type": "new",
+          "published_at": "2026-11-30T11:00:00Z",
+          "summary": "FDA 公告撤销 NDA 213137 与 NDA 216157 的批准。",
+          "from": "两项 NDA 仍是有效批准（加速批准：NDA 213137 片剂 300/500 mg；NDA 216157 混悬用片 300 mg），但产品已于 2024-09-26 起由厂商自愿撤市、停止分销",
+          "to": "两项 NDA 批准自 2026-11-30 撤销；此后无批准申请的州际分销属违法——法律上不能再以现有 NDA 回到美国市场",
+          "source_keys": [
+            "fr_oxbryta"
+          ],
+          "changes_judgment": true,
+          "earliest_public_at": "2026-11-27 08:45 ET（Federal Register 公开查阅归档，Filed 11-27-26; 8:45 am）",
+          "proof": {
+            "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor#:~:text=Approval%20is%20withdrawn%20as%20of%20November%2030%2C%202026",
+            "label": "91 FR 77164 DATES 段",
+            "agency": "FDA（Federal Register 通知）",
+            "locator": "91 FR 77164，DATES：“Approval is withdrawn as of November 30, 2026.”；77165 末段：无批准申请的州际分销违法",
+            "pdf": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24166.pdf#page=1"
+          },
+          "prior_proof": {
+            "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due#:~:text=is%20being%20voluntarily%20withdrawn%20from%20the%20market",
+            "label": "FDA 2024-09-26 提示（已撤市、批准仍在）",
+            "locator": "FDA Drug Alerts and Statements，[9/26/2024] 第 1–2 段"
+          }
+        },
+        {
+          "key": "market-withdrawal-2024",
+          "date": "2024-09-26",
+          "type": "new",
+          "summary": "FDA 提示：Pfizer 自愿将 Oxbryta 撤市并停止分销，医生应停止处方（批准当时仍保留）。",
+          "from": "在售（加速批准）",
+          "to": "厂商自愿撤市、停止分销，FDA 要求停止处方",
+          "source_keys": [
+            "fda_oxbryta_2024"
+          ],
+          "changes_judgment": true,
+          "proof": {
+            "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due#:~:text=is%20being%20voluntarily%20withdrawn%20from%20the%20market",
+            "label": "FDA 2024-09-26 提示",
+            "agency": "FDA",
+            "locator": "[9/26/2024] 第 1 段"
+          }
+        },
+        {
+          "key": "no-path-2026-08",
+          "date": "2026-08-04",
+          "type": "evidence",
+          "summary": "Pfizer（企业披露）致社区信：与 FDA 沟通后在美国已无让 Oxbryta 重新上市的可行路径；产品仍在全球撤市状态。",
+          "source_keys": [
+            "pfizer_oxbryta_2026"
+          ],
+          "changes_judgment": false
+        }
+      ],
+      "claims": [
+        {
+          "key": "c5",
+          "kind": "fact",
+          "text": "Federal Register 通知本身未说明供货状态；FDA 2024-09-26 提示写明厂商自愿撤市、停止分销，Pfizer 2026-08-04 信件（企业披露）称产品仍在全球撤市状态。",
+          "source_keys": [
+            "fda_oxbryta_2024",
+            "pfizer_oxbryta_2026"
+          ],
+          "locator": "FDA 提示第 1–2 段；Pfizer 信脚注 *Background"
+        },
+        {
+          "key": "c6",
+          "kind": "inference",
+          "text": "Medicaid PDL、PBM 处方集与 CMS 药品数据中的残留 Oxbryta 条目预计按“批准撤销”做终止清理；对在治患者的直接影响应已在 2024-09 发生（推断）。",
+          "source_keys": [
+            "fr_oxbryta",
+            "fda_oxbryta_2024"
+          ],
+          "locator": "—"
+        },
+        {
+          "key": "c7",
+          "kind": "fact",
+          "text": "FDA（2024-09-26）：Oxbryta 由厂商自愿撤市；医生应停止处方，患者应与医生讨论停药并改用其他疗法。",
+          "source_keys": [
+            "fda_oxbryta_2024"
+          ],
+          "locator": "[9/26/2024] 第 1 段"
+        },
+        {
+          "key": "c8",
+          "kind": "fact",
+          "text": "企业披露（Pfizer，2026-08-04）：基于与 FDA 的沟通，在美国已没有让 Oxbryta 重新上市的可行路径。监管机构原文是 Federal Register 通知；此条只是公司说法。",
+          "source_keys": [
+            "pfizer_oxbryta_2026"
+          ],
+          "locator": "第 2 段"
+        },
+        {
+          "key": "c9",
+          "kind": "fact",
+          "text": "最早可证明的公开时间：2026-11-27 08:45 ET（Federal Register 公开查阅归档）；刊登日 2026-11-30；撤销生效日 2026-11-30。",
+          "source_keys": [
+            "fr_oxbryta"
+          ],
+          "locator": "页脚“[FR Doc. 2026-24166 Filed 11-27-26; 8:45 am]”；DATES 段"
+        }
+      ],
+      "analysis": {
+        "fact": "FDA 于 2026-11-30 撤销 Oxbryta 两项 NDA（91 FR 77164–77165）；产品自 2024-09-26 已撤市。",
+        "prior": "两项 NDA 为有效的加速批准（附 HOPE Kids 2 确证要求），但自 2024-09-26 起厂商已自愿撤市、停止分销。",
+        "baseline_verified": true,
+        "delta": "从“批准仍在、产品已撤市”变为“批准撤销、不得州际分销”。",
+        "mechanism": "批准撤销 → 现有 NDC 永久失去合法分销基础 → 返利计划、药品数据库与处方集里的残留条目需按终止处理；患者用药中断已在 2024-09 发生。",
+        "implication": "直接商业影响小：主要是 MDRP/340B 价格文件、合同与处方集残留条目的清理；镰状细胞病竞品预测不应再假设 Oxbryta 回归（推断）。",
+        "next_check": "核对 CMS Medicaid Drug Rebate Program 产品数据中 Oxbryta NDC 的终止日期；抽查 2 个州 Medicaid PDL 是否仍列名。",
+        "discussion": "Oxbryta 从撤市（2024-09）到撤销批准（2026-11）相隔 26 个月。加速批准药物确证失败后，这段“已撤市、批准仍在”的空档期给 Medicaid、PBM 和竞品分别带来了什么风险？",
+        "discussion_evidence": "FDA 2024-09-26 提示（撤市、停止处方）；Pfizer 2026-08-04 信（无可行回归路径）；91 FR 77164–77165（FDA 2026-07-02 会议、07-14 函、07-31 申请、11-30 生效）。"
+      },
+      "uncertainty": {
+        "known": "撤销生效日、法律后果与 2024-09 撤市事实均有原文。",
+        "missing": "CMS MDRP 产品数据中 Oxbryta NDC 的终止日期；各州 PDL/PBM 处方集是否仍有残留条目。",
+        "decision_at_risk": "季度返利申报与镰状细胞病竞品预测基线。",
+        "next_doc": {
+          "agency": "CMS",
+          "document": "Medicaid Drug Rebate Program Product Data（Oxbryta NDC termination date）"
+        }
+      },
+      "misread": "不是新的召回或供货中断：产品 2024-09 已撤市。11-30 是批准的法律撤销。",
+      "actions": [
+        {
+          "who": "Medicaid 返利/Trade 团队",
+          "action": "核对 MDRP 与药品数据库（FDB、Medi-Span）中 Oxbryta NDC 的终止日期，清理合同与返利申报里的残留 NDC",
+          "by": "2026-12-31 季度返利申报前"
+        },
+        {
+          "who": "Market Access/Payer 团队",
+          "action": "确认重点客户处方集与州 PDL 已移除 Oxbryta；镰状细胞病竞品预测中删除“Oxbryta 回归”情景",
+          "by": "2027 年度预测锁定前"
+        },
+        {
+          "who": "医学事务/患者服务",
+          "action": "不需要紧急转换患者（FDA 2024-09 已要求停止处方）；更新对外 FAQ，写明批准已于 11-30 撤销",
+          "by": "本周"
+        }
+      ],
+      "corrections": [
+        {
+          "round": "R03",
+          "at": "2026-12-02",
+          "field": "analysis.implication / impact",
+          "before": "镰状细胞病领域在 Medicaid 中的竞品与替代疗法 PA 量可能变化；Hub 需处理在治患者转换（推断，未核实当前供货状态）。影响 3/5。",
+          "after": "直接商业影响小：产品 2024-09 已撤市，本次是法律收尾；需要做的是 NDC、返利与处方集残留条目清理。影响 2/5。",
+          "reason": "R02 把“未核实供货状态”留成了开放问题，却仍推断有患者转换。R03 打开 FDA 2024-09-26 提示与 Pfizer 2026-08-04 信件，确认产品早已撤市。",
+          "summary": "R02 说“Hub 需处理在治患者转换”；FDA 2024-09-26 提示显示产品当时已撤市，R03 改为“法律收尾、清理残留数据”，影响 3→2。",
+          "evidence": [
+            {
+              "label": "FDA 2024-09-26 撤市提示",
+              "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerting-patients-and-health-care-professionals-about-voluntary-withdrawal-oxbryta-market-due"
+            },
+            {
+              "label": "Pfizer 2026-08-04 信（企业披露）",
+              "url": "https://static.webfiles.pfizer.com/pfizer.com_voxelotor_aug2026"
+            },
+            {
+              "label": "91 FR 77164–77165",
+              "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24166/global-blood-therapeutics-withdrawal-of-approval-of-new-drug-application-for-oxbryta-voxelotor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ipay2028-negotiated-prices",
+      "revision_kind": "minor",
+      "revision_note": "R03 复核：重开 CMS 事实表 PDF，价格单位（30 日供应）、适用期（CY 2028，2028-01-01 起）与对照列（CY2025 Medicare 毛成本）均与页面表述一致；精确到页的定位；补“按规格未核”的不确定性。",
+      "changes": [
+        {
+          "key": "announce",
+          "date": "2026-11-23",
+          "type": "new",
+          "summary": "谈判期于 11-01 结束，CMS 公布 13 个 MFP 与节省估算。",
+          "from": "15 个药品已入选（含 Tradjenta 首次再谈判），价格未知",
+          "to": "13 个药品有协议 MFP；Xeljanz、Xolair 无 MFP；Botox 暂不按入选药处理",
+          "source_keys": [
+            "cms_ipay2028_fs",
+            "cms_pr_ipay2028"
+          ],
+          "changes_judgment": true,
+          "recorded_at": "2026-12-01T17:55:00Z",
+          "proof": {
+            "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf#page=3",
+            "label": "CMS 事实表第 3 页价格表",
+            "agency": "CMS",
+            "locator": "第 3 页价格表：列“Agreed to Negotiated Price for 30-day Supply for CY 2028”；Trulicity 行 $150、Tradjenta 行 $81；表注：毛成本按 CY2025 30 日供应"
+          },
+          "prior_proof": {
+            "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf#page=3",
+            "label": "同表“Medicare Gross Cost for 30-day Supply, CY 2025”列（对照基准）",
+            "locator": "第 3 页同行：Trulicity $965、Tradjenta $469（毛成本，不是净价）"
+          }
+        }
+      ],
+      "claims": [
+        {
+          "key": "c3",
+          "text": "Trulicity 30 日供应 MFP 为 $150，2025 年 Medicare 毛成本 $965（-84%）；Tradjenta 再谈判价 $81（原 $469，-83%）。",
+          "kind": "fact",
+          "source_keys": [
+            "cms_ipay2028_fs"
+          ],
+          "locator": "第 3 页价格表 Trulicity 行、Tradjenta 行（单位：30 日供应；价格适用 CY 2028；对比列为 CY2025 Medicare 毛成本）"
+        },
+        {
+          "key": "c8",
+          "kind": "open",
+          "text": "事实表价格是药品级“30 日供应”价格；Trulicity 各规格（每周笔剂）按 NDC 的 MFP 需查 CMS MFP 数据文件，本次未打开，不能据此推出某一规格的单价。",
+          "source_keys": [
+            "cms_ipay2028_fs"
+          ],
+          "locator": "第 3 页列标题“Agreed to Negotiated Price for 30-day Supply for CY 2028”"
+        },
+        {
+          "key": "c9",
+          "kind": "inference",
+          "text": "−84% 是相对 CY2025 Medicare 毛成本（未扣返利）的降幅，不等于相对净价的降幅；实际支付、患者自付与销量变化本次均无法证明（推断）。",
+          "source_keys": [
+            "cms_ipay2028_fs"
+          ],
+          "locator": "第 3 页表注“Gross costs … based on a 30-day supply using CY 2025 Medicare prescription fills”"
+        }
+      ],
+      "prep": [
+        {
+          "date": "2027-03-01",
+          "kind": "deadline",
+          "who": "定价与政府事务团队",
+          "what": "读 CMS 对每个 MFP 的解释说明，比对本公司药品的谈判论据",
+          "by": "2027-03-01 发布当周"
+        }
+      ]
+    },
+    {
+      "key": "uhc-dec-2026-bulletin",
+      "revision_kind": "minor",
+      "revision_note": "R03：不再作为首页头条（发布时刻未证实、旧基线未核实）；R02 复核主张改指向 UHC 索引页（原误挂在 Quick View PDF 上）。",
+      "claims": [
+        {
+          "key": "c5",
+          "kind": "open",
+          "text": "R02 复核（2026-12-01）：UHC 索引页显示“Last Published 12.01.2026”，无时刻；对 07:00 与 11:30 两个截止均标为时间不确定。",
+          "source_keys": [
+            "uhc_index"
+          ],
+          "locator": "UHC 商业保险政策索引页 Bulletin 列表"
+        }
+      ],
+      "corrections": [
+        {
+          "round": "R03",
+          "at": "2026-12-02",
+          "field": "首页头条选择",
+          "before": "R02 首页“今天最值得看”选了本事件，此前/现在写成“11 月公告 → 12 月公告”。",
+          "after": "R03 不再作为头条：发布时刻无法证明，旧政策版本未核实，“此前/现在”只是公告月份，说不出旧条款和新条款。",
+          "reason": "R03 头条规则要求：原文已核对、旧基线已核实、时刻可证明、旧新条件可写清并有原文定位。",
+          "summary": "R02 头条改为普通条目：缺旧新条款对照与发布时刻证明。",
+          "evidence": [
+            {
+              "label": "UHC 12 月公告 Quick View PDF",
+              "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/medical-policy-update-bulletin-december-2026.pdf"
+            }
+          ]
+        }
+      ],
+      "prep": [
+        {
+          "date": "2027-01-01",
+          "kind": "effective",
+          "who": "Field reimbursement 与 Hub（Leqvio、Eylea 类 VEGF、CSF 产品）",
+          "what": "取得完整版政策 PDF，逐条比对 2027-01-01 修订的 PA 标准，更新 PA 资料包",
+          "by": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "key": "negotiation-final-rule-4215f",
+      "prep": [
+        {
+          "date": "2026-12-05",
+          "kind": "effective",
+          "who": "政府事务/法务",
+          "what": "按最终规则文本更新 IPAY 2029 及以后周期的内部合规清单",
+          "by": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "key": "ipay2029-cycle-deadlines",
+      "prep": [
+        {
+          "date": "2026-12-10",
+          "kind": "deadline",
+          "who": "有生物类似药在研的厂商（法务、监管）",
+          "what": "决定是否提交生物类似药延迟请求并备齐材料",
+          "by": "2026-12-10"
+        },
+        {
+          "date": "2027-02-01",
+          "kind": "deadline",
+          "who": "定价、Market Access 与财务团队",
+          "what": "准备入选/未入选两种情景的 Part D 与 Part B 收入预测",
+          "by": "2027-01-31"
+        },
+        {
+          "date": "2027-02-28",
+          "kind": "deadline",
+          "who": "入选药厂商（法务、定价）",
+          "what": "签署谈判协议",
+          "by": "2027-02-28"
+        },
+        {
+          "date": "2027-03-01",
+          "kind": "deadline",
+          "who": "入选药厂商（HEOR、定价）",
+          "what": "提交厂商数据（研发成本、单位成本、替代疗法证据）",
+          "by": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "key": "ipay2027-mfp-effective",
+      "prep": [
+        {
+          "date": "2027-01-01",
+          "kind": "payment_start",
+          "who": "Trade/渠道、患者服务与财务",
+          "what": "确认 MFP 生效后药房退款（effectuation）流程、现金流与 Part D 共付沟通就绪",
+          "by": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "key": "esi-2027-npf-exclusions",
+      "prep": [
+        {
+          "date": "2027-01-01",
+          "kind": "contract_year",
+          "who": "Zepbound KwikPen/瓶装、Humira、Stelara 相关商业团队与 Hub",
+          "what": "准备被排除产品患者的转换或例外申请支持；首选产品团队准备新增患者服务能力",
+          "by": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "key": "340b-rebate-pilot-2027",
+      "prep": [
+        {
+          "date": "2027-01-01",
+          "kind": "effective",
+          "who": "参与试点厂商的 340B/合同团队",
+          "what": "上线返利申请与理赔数据核对流程",
+          "by": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "key": "ms-medicaid-pdl-2027",
+      "prep": [
+        {
+          "date": "2027-01-01",
+          "kind": "effective",
+          "who": "Humira、Jardiance、Trelegy 的 Medicaid 客户团队",
+          "what": "跟踪 P&T 与 DOM 批准结果；批准前不要对外确认变化",
+          "by": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "key": "caa2026-pbm-partd-proposed-rule",
+      "prep": [
+        {
+          "date": "2026-12-15",
+          "kind": "comment_close",
+          "who": "政府事务团队",
+          "what": "如需就 PBM 报酬脱钩提交意见，定稿并提交",
+          "by": "2026-12-15 17:00 ET"
+        }
+      ]
+    }
+  ]
+}

@@ -42,6 +42,8 @@ function build(storePath = path.join(DATA, 'store.json'), outDir = DATA, siteOut
   fs.writeFileSync(path.join(outDir, 'claims.csv'), csv(events.flatMap((e) => e.claims.map((c) => ({ ...c, event_id: e.id }))), ['id', 'event_id', 'kind', 'text', 'locator', 'source_ids']));
   fs.writeFileSync(path.join(outDir, 'key_dates.csv'), csv(events.flatMap((e) => e.key_dates.map((d) => ({ ...d, event_id: e.id, precision: core.precisionOf(d.date) }))), ['event_id', 'kind', 'date', 'precision', 'status', 'estimated', 'label', 'source_ids']));
   fs.writeFileSync(path.join(outDir, 'sources.csv'), csv(Object.values(sources), ['id', 'publisher', 'title', 'doc_type', 'pub_date', 'access', 'locator', 'url', 'note']));
+  fs.writeFileSync(path.join(outDir, 'claim_source_map.csv'), csv(events.flatMap((e) => e.claims.flatMap((c) => c.source_ids.map((sid) => ({ event_id: e.id, event_key: e.key, claim_id: c.id, kind: c.kind, claim: c.text, claim_locator: c.locator, source_id: sid, publisher: (sources[sid] || {}).publisher, source_title: (sources[sid] || {}).title, source_pub_date: (sources[sid] || {}).pub_date, source_url: (sources[sid] || {}).url })))),
+    ['event_id', 'event_key', 'claim_id', 'kind', 'claim', 'claim_locator', 'source_id', 'publisher', 'source_title', 'source_pub_date', 'source_url']));
   fs.writeFileSync(path.join(outDir, 'revisions.json'), JSON.stringify(events.map((e) => ({ event_id: e.id, revisions: e.revisions })), null, 2));
 
   const snap = {
