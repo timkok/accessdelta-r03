@@ -33,7 +33,8 @@
     // Live views are computed as of the data cutoff of the last real run, not the visitor's clock,
     // so an un-updated morning shows yesterday's edition labelled as such instead of an empty "today".
     const wr = (D.watch || {}).last_run;
-    const iso = wr ? wr.started_at : D.snapshot.cutoffISO;
+    // a gap-fill run only re-checks the failed sources, so coverage for everything is the complete-check cutoff
+    const iso = wr ? (wr.mode === 'gap_fill' ? (D.watch.last_complete_cutoff || wr.started_at) : wr.started_at) : D.snapshot.cutoffISO;
     return { date: C.etDate(iso), label: `${C.etDate(iso)} ${C.etTime(iso)}`, cutoffISO: iso, live: true };
   }
   function staleInfo() {
@@ -63,7 +64,7 @@
     const w = D.watch || {}, wr = w.last_run;
     const live = state.mode === 'live';
     const dotCls = wr ? (wr.status === 'success' ? 'ok' : wr.status) : '';
-    const cutoff = live ? (wr ? wr.started_at : D.snapshot.cutoffISO) : a.cutoffISO;
+    const cutoff = a.cutoffISO;
     const gaps = live ? (D.open_gaps || []) : [];
     const st = staleInfo();
     const ciLink = wr && wr.ci ? `<a href="${esc(wr.ci.url)}" target="_blank" rel="noopener">GitHub Actions #${esc(wr.ci.run_id)}</a>` : '本地运行（无云端回执）';

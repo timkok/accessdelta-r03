@@ -60,7 +60,8 @@ function build(storePath = path.join(DATA, 'store.json'), outDir = DATA, siteOut
   const cur = wruns[wruns.length - 1] || null;
   const curFull = [...wruns].reverse().find((r) => r.mode !== 'gap_fill') || cur;
   const prev = curFull ? [...wruns].reverse().find((r) => r.started_at < curFull.started_at && r.mode !== 'gap_fill') || null : null;
-  const liveAsOf = cur ? { date: core.etDate(cur.started_at), label: `${core.etDate(cur.started_at)} ${core.etTime(cur.started_at)}`, cutoffISO: cur.started_at } : SNAPSHOT;
+  const curCut = cur ? (cur.mode === 'gap_fill' ? (ws.last_complete_cutoff || cur.started_at) : cur.started_at) : null;
+  const liveAsOf = cur ? { date: core.etDate(curCut), label: `${core.etDate(curCut)} ${core.etTime(curCut)}`, cutoffISO: curCut } : SNAPSHOT;
   const since = core.sinceLastView(events, prev && prev.started_at, cur && cur.finished_at);
   const view = { as_of: liveAsOf, generated_at: new Date().toISOString(), edition: cur, previous_edition: prev,
     since_last: { counts: since.counts, total: since.total, items: since.items.map((x) => ({ kind: x.kind, date: x.date, event_id: x.event.id, title: x.event.title, change_id: x.change && x.change.id, revision: x.revision && x.revision.rev })) },
