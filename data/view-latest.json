@@ -1,11 +1,36 @@
 {
   "as_of": {
     "date": "2026-12-01",
-    "label": "2026-12-01 17:06",
-    "cutoffISO": "2026-12-01T22:06:34.666Z"
+    "label": "2026-12-01 19:00",
+    "cutoffISO": "2026-12-02T00:00:43.462Z"
   },
-  "generated_at": "2026-12-01T23:58:25.248Z",
+  "generated_at": "2026-12-02T00:00:50.627Z",
   "edition": {
+    "run_id": "watch-20261202T000043-7813",
+    "mode": "full",
+    "ci": {
+      "provider": "GitHub Actions",
+      "run_id": "46774807246",
+      "url": "https://github.com/timkok/accessdelta-r03/actions/runs/46774807246",
+      "event": "workflow_dispatch"
+    },
+    "last_complete_cutoff": "2026-12-02T00:00:43.462Z",
+    "status": "success",
+    "started_at": "2026-12-02T00:00:43.462Z",
+    "finished_at": "2026-12-02T00:00:50.566Z",
+    "window": {
+      "from": "2026-12-01T22:06:34.666Z",
+      "to": "2026-12-02T00:00:43.462Z"
+    },
+    "counts": {
+      "new": 0,
+      "substantive": 0,
+      "repeat": 6,
+      "pending": 0
+    },
+    "gaps": 0
+  },
+  "previous_edition": {
     "run_id": "watch-20261201T220634-4833",
     "status": "success",
     "started_at": "2026-12-01T22:06:34.666Z",
@@ -22,34 +47,39 @@
     },
     "gaps": 0
   },
-  "previous_edition": {
-    "run_id": "watch-20261201T220506-3ec9",
-    "status": "success",
-    "started_at": "2026-12-01T22:05:06.553Z",
-    "finished_at": "2026-12-01T22:05:08.218Z",
-    "window": {
-      "from": "2026-12-01T22:04:58.452Z",
-      "to": "2026-12-01T22:05:06.553Z"
-    },
-    "counts": {
-      "new": 0,
-      "substantive": 0,
-      "repeat": 5,
-      "pending": 0
-    },
-    "gaps": 0
-  },
   "since_last": {
     "counts": {
       "new": 0,
-      "substantive": 0,
-      "backfill": 0,
+      "substantive": 1,
+      "backfill": 1,
       "repeat": 0,
       "pending": 0,
-      "evidence": 0
+      "evidence": 1
     },
-    "total": 0,
-    "items": []
+    "total": 3,
+    "items": [
+      {
+        "kind": "substantive",
+        "date": "2026-12-01",
+        "event_id": "EVT-57f964eb",
+        "title": "FDA 撤销 Oxbryta（voxelotor）两项 NDA 批准，2026-11-30 生效：2024 年 9 月撤市后的法律收尾",
+        "revision": 2
+      },
+      {
+        "kind": "backfill",
+        "date": "2024-09-26",
+        "event_id": "EVT-57f964eb",
+        "title": "FDA 撤销 Oxbryta（voxelotor）两项 NDA 批准，2026-11-30 生效：2024 年 9 月撤市后的法律收尾",
+        "change_id": "CHG-fec7a0d9"
+      },
+      {
+        "kind": "evidence",
+        "date": "2026-08-04",
+        "event_id": "EVT-57f964eb",
+        "title": "FDA 撤销 Oxbryta（voxelotor）两项 NDA 批准，2026-11-30 生效：2024 年 9 月撤市后的法律收尾",
+        "change_id": "CHG-3a096801"
+      }
+    ]
   },
   "lead": {
     "event_id": "EVT-57f964eb",
