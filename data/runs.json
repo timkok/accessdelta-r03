@@ -315,5 +315,34 @@
       "changes": 30,
       "revisions": 38
     }
+  },
+  {
+    "run_id": "run-20261202T000438-2fa8",
+    "started_at": "2026-12-02T00:04:38.449Z",
+    "batches": [
+      {
+        "batch_id": "R03-B004-verification-and-corrections",
+        "hash": "24cd02e64b8e",
+        "status": "noop",
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "sources_new": 0,
+        "errors": []
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-02T00:04:38.450Z",
+    "coverage": {
+      "from": "2026-12-01",
+      "to": "2026-12-01"
+    },
+    "totals": {
+      "events": 22,
+      "sources": 37,
+      "claims": 87,
+      "changes": 30,
+      "revisions": 38
+    }
   }
 ]

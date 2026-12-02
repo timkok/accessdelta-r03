@@ -382,14 +382,14 @@
       } else {
         L.push(`   变化：${a.delta}`);
         const acts = e.actions || [];
-        if (acts.length) { L.push('   谁需要采取什么行动：'); acts.forEach((x) => L.push(`   - ${x.who}：${x.action}${x.by ? `（${x.by} 前）` : ''}`)); }
+        if (acts.length) { L.push('   谁需要采取什么行动：'); acts.forEach((x) => L.push(`   - ${x.who}：${x.action}${x.by ? `（${/前$/.test(x.by) ? x.by : x.by + ' 前'}）` : ''}`)); }
         else L.push(`   下一步：${a.next_check}`);
         L.push(`   对我们意味着（推断）：${a.implication}`);
       }
       if (e.uncertainty) L.push(`   不确定性：${e.uncertainty.missing}（受影响判断：${e.uncertainty.decision_at_risk}）`);
       if (e.misread) L.push(`   易误读：${e.misread}`);
-      if (ch && ch.proof) L.push(`   核对原文：${ch.proof.label || ''} ${ch.proof.locator || ''} ${ch.proof.url}`.replace(/\s+/g, ' ').trim());
-      if (ch && ch.prior_proof) L.push(`   旧版对照：${ch.prior_proof.label || ''} ${ch.prior_proof.locator || ''} ${ch.prior_proof.url}`.replace(/\s+/g, ' ').trim());
+      if (ch && ch.proof) L.push('   ' + `核对原文：${ch.proof.label || ''}｜${ch.proof.locator || ''}｜${ch.proof.url}`);
+      if (ch && ch.prior_proof) L.push('   ' + `旧版对照：${ch.prior_proof.label || ''}｜${ch.prior_proof.locator || ''}｜${ch.prior_proof.url}`);
       const sids = [...new Set((e.claims || []).flatMap((c) => c.source_ids))].slice(0, 4);
       sids.forEach((sid) => { const s = sourcesById[sid]; if (s) L.push(`   来源：${srcLine(s)}`); });
       (e.corrections || []).forEach((c) => L.push(`   更正记录（${c.round}）：原判断“${c.before}” → 现判断“${c.after}”；原因：${c.reason}`));
