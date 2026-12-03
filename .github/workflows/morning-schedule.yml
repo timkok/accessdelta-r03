@@ -1,0 +1,15 @@
+name: AccessDelta daily morning schedule
+# 10:00 UTC every day = 05:00 ET in winter (EST) and 06:00 ET in summer (EDT),
+# so the brief is published before 07:00 ET all year, weekends included.
+# Enabled 2026-12-03 at the owner's request ("每天更新"). To stop:
+#   gh workflow disable morning-schedule.yml --repo timkok/accessdelta-r03
+on:
+  schedule:
+    - cron: "0 10 * * *"
+jobs:
+  morning:
+    uses: ./.github/workflows/update.yml
+    with:
+      trigger: schedule
+    permissions:
+      contents: write
