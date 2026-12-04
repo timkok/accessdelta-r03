@@ -4,6 +4,7 @@ CLM-8c3cce49,EVT-04093c01,fact,IPAY 2029 及以后，CMS 最多选择 20 个 Par
 CLM-a97e9b17,EVT-04093c01,fact,小型生物技术药临时价格下限（Temporary Floor）新适用于 IPAY 2029 与 2030。,Small Biotech 段,SRC-295fe9d7
 CLM-99264400,EVT-04093c01,fact,2029 年及以后的 MFP 生效政策计划在 2027 年通过规则制定写入法规。,MFP effectuation 段,SRC-295fe9d7
 CLM-b04e2135,EVT-04093c01,fact,Federal Register 2026-22792 于 2026-11-09 刊登，RIN 0938-AV90，法规 2026-12-05 生效。,DATES 段,SRC-8f10ce58
+CLM-4a6d022a,EVT-08725238,fact,"The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled ""E6(R3) Good Clinical Practice: Annex 2."" The guidance was prepared under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). The guidance provides additional considerations for the application of good cli",91 FR 77858,SRC-1a918c42
 CLM-5e18f800,EVT-0e30ea05,fact,Intravenous Iron Replacement Therapy (Injectafer & Monoferric) 政策 Revised，2026-12-01 生效。,Medical Benefit Drug Policy Updates 表,SRC-0302e41f
 CLM-73b90bf8,EVT-0e30ea05,fact,Genglycos（pariglasgene brecaparvovec）与 Pasatru（garetosmab）为 New 政策，2026-12-01 生效。,同上,SRC-0302e41f
 CLM-6254fdc7,EVT-0e30ea05,open,IV 铁剂修订细节未读。,—,SRC-0302e41f
@@ -12,12 +13,14 @@ CLM-d9dd9897,EVT-1c683b0d,fact,首年减少 Original Medicare 药品支付约 43
 CLM-d326ca92,EVT-1c683b0d,fact,340B 补救抵扣自 CY2027 由 0.5% 提至 2%，直至累计 78 亿美元（预计 CY2031）。,Remedy offset 段,SRC-77eba3a4
 CLM-40a54b6f,EVT-1c683b0d,fact,新增 8 个肉毒毒素注射代码需事前授权。,Prior Authorization 段,SRC-77eba3a4
 CLM-33ac7f1c,EVT-1c683b0d,inference,事实表未写明规则生效日；按 OPPS 惯例以 2027-01-01 为支付年度起点（推断）。,—,SRC-77eba3a4
+CLM-050556e7,EVT-27997569,fact,"The Food and Drug Administration (FDA, the Agency, or we) is announcing a request for information from the public regarding new drug applications (NDAs) submitted pursuant to section 505(b)(2) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) that propose nonprescription use of a drug where that drug has been previously approved for prescription use in an application held by another applicant",91 FR 77855,SRC-d9c9efe0
 CLM-2ff04e11,EVT-2f213c6b,fact,Weight Loss 类排除 ZEPBOUND KWIKPENS 与 ZEPBOUND VIALS；替代品为 liraglutide、FOUNDAYO、WEGOVY HD、WEGOVY PENS、WEGOVY TABLETS、ZEPBOUND PENS。,Weight Loss 行,SRC-2962c1ea
 CLM-7b5979b1,EVT-2f213c6b,fact,HUMIRA 及多个 adalimumab 生物类似药被排除，首选 adalimumab-adaz、adalimumab-adbm（Boehringer Ingelheim 与 Quallent）、SIMLANDI、adalimumab-ryvk（Teva）。,Adalimumab Products for Inflammatory Conditions 行,SRC-2962c1ea
 CLM-ff8ac267,EVT-2f213c6b,fact,STELARA SC/IV 与多个 ustekinumab 生物类似药被排除，首选 ustekinumab-ttwe（Quallent）等。,Ustekinumab Products 行,SRC-2962c1ea
 CLM-9519c807,EVT-2f213c6b,fact,CGM：EVERSENSE 365 被排除；DEXCOM G6/G7 与 FREESTYLE LIBRE 为首选。,Continuous Glucose Monitoring Systems 行,SRC-2962c1ea
 CLM-5bf92e61,EVT-2f213c6b,fact,不是所有 Express Scripts 客户都使用 NPF；具体计划可能不同。,首页说明段,SRC-2962c1ea
 CLM-466bafb5,EVT-2f213c6b,open,该清单与 2026 年版的逐项差异未比对（未取得 2026 版原文）。,—,SRC-2962c1ea
+CLM-56420d4d,EVT-3807408a,fact,"The Food and Drug Administration (FDA or Agency) is announcing the revocation of the biologics license for ANDEXXA (coagulation factor Xa (recombinant), inactivated-zhzo) (a recombinant modified human factor Xa (FXa) protein). AstraZeneca AB requested revocation of the biologics license and has waived its opportunity for a hearing. FDA has determined that the biologics license for ANDEXXA was revo",91 FR 79711,SRC-4c1f46f9
 CLM-fa25df28,EVT-47b03645,fact,Benlysta、Gazyva、Leqvio、Oncology Medication Clinical Coverage、Ophthalmologic VEGF Inhibitors、White Blood Cell Colony Stimulating Factors 等政策“Revised”，2027-01-01 生效。,Medical Benefit Drug Policy Updates 表,SRC-fe113e04
 CLM-61f12c49,EVT-47b03645,fact,按公告定义，“Revised”表示临床覆盖标准已有修改；“Updated”表示标准未改。,Policy Update Classifications,SRC-fe113e04
 CLM-754b7bb7,EVT-47b03645,open,各项修订的具体条款（如 VEGF 抑制剂是否改变首选/阶梯顺序）需完整版公告确认。,Quick View 未含细则,SRC-fe113e04
@@ -34,6 +37,7 @@ CLM-b68f163e,EVT-57f964eb,inference,Medicaid PDL、PBM 处方集与 CMS 药品�
 CLM-75c57f8e,EVT-57f964eb,fact,FDA（2024-09-26）：Oxbryta 由厂商自愿撤市；医生应停止处方，患者应与医生讨论停药并改用其他疗法。,[9/26/2024] 第 1 段,SRC-a4930946
 CLM-79bd0aa2,EVT-57f964eb,fact,企业披露（Pfizer，2026-08-04）：基于与 FDA 的沟通，在美国已没有让 Oxbryta 重新上市的可行路径。监管机构原文是 Federal Register 通知；此条只是公司说法。,第 2 段,SRC-31b7433a
 CLM-bd7f4d78,EVT-57f964eb,fact,最早可证明的公开时间：2026-11-27 08:45 ET（Federal Register 公开查阅归档）；刊登日 2026-11-30；撤销生效日 2026-11-30。,页脚“[FR Doc. 2026-24166 Filed 11-27-26; 8:45 am]”；DATES 段,SRC-22b03aae
+CLM-f56e8dc0,EVT-5888cbeb,fact,"The Food and Drug Administration is proposing to establish requirements for the administrative detention of tobacco products believed to be adulterated or misbranded under the Federal Food, Drug, and Cosmetic Act. This action, if finalized, will allow FDA to detain such products if encountered during inspections of facilities or vehicles where tobacco products are manufactured, processed, packed, ",91 FR 79551,SRC-e3bdc2c7
 CLM-f2b035d8,EVT-5f06009b,fact,13 个药品的 MFP 自 2028-01-01 起适用。,第 1 页首段,SRC-f5274f15
 CLM-2e0b2260,EVT-5f06009b,fact,若 2025 年即按协议价计算，净节省约 92 亿美元（约 45%）；计入 Manufacturer Discount Program 后约 55 亿美元（约 33%）。,“Estimated Medicare Net Savings in 2025”,SRC-f5274f15
 CLM-7ef11bf7,EVT-5f06009b,fact,Trulicity 30 日供应 MFP 为 $150，2025 年 Medicare 毛成本 $965（-84%）；Tradjenta 再谈判价 $81（原 $469，-83%）。,第 3 页价格表 Trulicity 行、Tradjenta 行（单位：30 日供应；价格适用 CY 2028；对比列为 CY2025 Medicare 毛成本）,SRC-f5274f15
@@ -53,6 +57,7 @@ CLM-89760ae3,EVT-85d3bbe9,open,已批准计划：Enbrel、Otezla、Xtandi、Farx
 CLM-c31adb16,EVT-86fe8afb,fact,受影响处方集设计将从 Dexcom 独家覆盖改为 Abbott FreeStyle Libre 独家覆盖，2027 年起。,页面正文,SRC-62e32cd3
 CLM-d910b888,EVT-86fe8afb,fact,Dexcom 现有覆盖维持至 2026-12-31；Dexcom 引导患者走医疗福利 DME 渠道。,页面正文,SRC-62e32cd3
 CLM-96c9d0d5,EVT-86fe8afb,open,哪些 CVS/Aetna 计划设计受影响、例外流程如何，未披露。,—,SRC-62e32cd3
+CLM-8f3a8e16,EVT-87d35a36,fact,"The Food and Drug Administration (FDA or we) is establishing January 1, 2030, as the uniform compliance date for food labeling regulations that are published on or after January 1, 2027, and on or before December 31, 2028. We periodically announce uniform compliance dates for new food labeling requirements to minimize the economic impact of labeling changes.",91 FR 77774,SRC-79575ee3
 CLM-2865422e,EVT-ad590d58,fact,"AHCCCS 页面列出“Preferred Drug Changes - Effective January 1, 2027”。","October 7, 2026 P&T 区块",SRC-96c176ff
 CLM-d2bd47d3,EVT-ad590d58,open,具体药品变化未知。,xlsx 附件未打开,SRC-96c176ff
 CLM-4b8edfae,EVT-b582b325,fact,MFN 协议为逐家企业自愿谈判，非法定。,检索摘要,SRC-e154f36a

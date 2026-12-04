@@ -1,21 +1,28 @@
 id,event_id,main_event_id,date,precision,type,summary,from,to,changes_judgment,time_unverified,published_at,recorded_at,source_ids
 CHG-04bbdeae,EVT-04093c01,EVT-04093c01,2026-11-05,day,new,最终规则发布。,2026-06-16 拟议规则（CMS-4215-P），意见期至 2026-08-17,最终规则，2026-12-05 生效,true,false,,2026-12-01T17:34:41.784Z,SRC-295fe9d7; SRC-a0a8afe9
+CHG-ef8b5aba,EVT-08725238,EVT-08725238,2026-12-03,day,pending,Federal Register 刊登：Notice。规则筛选判定与药品商业相关，影响未经人工核实。,,,false,false,,2026-12-04T18:54:15.065Z,SRC-1a918c42
 CHG-5cea9429,EVT-0e30ea05,EVT-0e30ea05,2026-11-01,day,new,11 月公告发布。,,,true,false,,2026-12-01T17:34:41.784Z,SRC-0302e41f
 CHG-aa7cafda,EVT-1c683b0d,EVT-1c683b0d,2026-11-04,day,new,最终规则发布。,340B 药品按 ASP+6% 支付；拟议 ASP−33.4%,定案 ASP−28%（CY2027）,true,false,,2026-12-01T17:34:41.784Z,SRC-77eba3a4
+CHG-28211e16,EVT-27997569,EVT-27997569,2026-12-03,day,pending,Federal Register 刊登：Notice。规则筛选判定与药品商业相关，影响未经人工核实。,,,false,false,,2026-12-04T18:54:15.065Z,SRC-d9c9efe0
 CHG-65f77de1,EVT-2f213c6b,EVT-2f213c6b,2026-08,month,new,2027 NPF 排除清单发布。,,,true,false,,2026-12-01T17:34:41.784Z,SRC-2962c1ea
+CHG-4414db1d,EVT-3807408a,EVT-3807408a,2026-12-04,day,pending,Federal Register 刊登：Notice。规则筛选判定与药品商业相关，影响未经人工核实。,,,false,false,,2026-12-04T18:54:15.065Z,SRC-4c1f46f9
 CHG-f88373c9,EVT-47b03645,EVT-47b03645,2026-12-01,day,new,12 月公告发布；能否早于 07:00 美东截止无法证明。,11 月公告,12 月公告（多项 2027-01-01 修订）,true,true,,2026-12-01T17:34:41.784Z,SRC-fe113e04
 CHG-fd3f1e26,EVT-527c05a8,EVT-527c05a8,2026-11,month,new,CMS 随最终规则发布 IPAY 2029 时间表。,第四轮日期仅见拟议规则,定案日期表,true,false,,2026-12-01T17:34:41.784Z,SRC-a0a8afe9
 CHG-fec7a0d9,EVT-57f964eb,EVT-57f964eb,2024-09-26,day,new,FDA 提示：Pfizer 自愿将 Oxbryta 撤市并停止分销，医生应停止处方（批准当时仍保留）。,在售（加速批准）,厂商自愿撤市、停止分销，FDA 要求停止处方,true,false,,2026-12-01T23:56:56.840Z,SRC-a4930946
 CHG-3a096801,EVT-57f964eb,EVT-57f964eb,2026-08-04,day,evidence,Pfizer（企业披露）致社区信：与 FDA 沟通后在美国已无让 Oxbryta 重新上市的可行路径；产品仍在全球撤市状态。,,,false,false,,2026-12-01T23:56:56.840Z,SRC-31b7433a
 CHG-538b335b,EVT-57f964eb,EVT-57f964eb,2026-11-30,day,new,FDA 公告撤销 NDA 213137 与 NDA 216157 的批准。,两项 NDA 仍是有效批准（加速批准：NDA 213137 片剂 300/500 mg；NDA 216157 混悬用片 300 mg），但产品已于 2024-09-26 起由厂商自愿撤市、停止分销,两项 NDA 批准自 2026-11-30 撤销；此后无批准申请的州际分销属违法——法律上不能再以现有 NDA 回到美国市场,true,false,2026-11-30T11:00:00Z,2026-12-01T17:49:50.595Z,SRC-22b03aae
+CHG-3be174bf,EVT-5888cbeb,EVT-5888cbeb,2026-12-04,day,pending,Federal Register 刊登：Proposed Rule。规则筛选判定与药品商业相关，影响未经人工核实。,,,false,false,,2026-12-04T18:54:15.065Z,SRC-e3bdc2c7
 CHG-f2e9f79d,EVT-5f06009b,EVT-5f06009b,2026-11-23,day,new,谈判期于 11-01 结束，CMS 公布 13 个 MFP 与节省估算。,15 个药品已入选（含 Tradjenta 首次再谈判），价格未知,13 个药品有协议 MFP；Xeljanz、Xolair 无 MFP；Botox 暂不按入选药处理,true,false,,2026-12-01T17:34:41.784Z,SRC-f5274f15; SRC-f9080de1
 CHG-ad0c10a4,EVT-5f06009b,EVT-5f06009b,2026-11-25,day,evidence,"CMS 发布按剂型/规格适用 MFP 的数据文件（ZIP，标注 November 25, 2026）。",仅有药品级 30 日供应价格,可按 NDC/规格查看 MFP 适用方式,false,false,,2026-12-01T17:34:41.784Z,SRC-ae6524c6
 CHG-5e3a4b08,EVT-5f06009b,EVT-5f06009b,2026-11-25,day,repeat,DistilINFO 复述 CMS 11-23 发布内容，无新增事实。,,,false,false,,2026-12-01T17:34:41.784Z,SRC-a8d28c2b
 CHG-361edc3c,EVT-5f06009b,EVT-5f06009b,2026-11-26,day,repeat,South Florida Hospital News 转载 CMS 新闻稿。,,,false,false,,2026-12-01T17:34:41.784Z,SRC-d79867cb
 CHG-40165e09,EVT-5f06009b,EVT-5f06009b,2026-12-01,day,evidence,CMS 选定药品页面于 12/01 12:05 PM 修改（内容未比对）。,,,false,false,2026-12-01T17:05:00Z,2026-12-01T17:34:41.784Z,SRC-ae6524c6
+CHG-2ff19e17,EVT-5f06009b,EVT-5f06009b,2026-12-04,day,pending,监测到原文变化（+2/−6 行），例：Medicare-Medicaid Coordination Overview,,,false,false,2026-12-04T18:54:15.065Z,2026-12-04T18:54:15.065Z,
 CHG-42a12f59,EVT-846a19a3,EVT-846a19a3,2026-10,month,new,DOM 发布供应商通知。,,,true,false,,2026-12-01T17:34:41.784Z,SRC-391fce0b
 CHG-b40c31b0,EVT-85d3bbe9,EVT-85d3bbe9,2026-07-31,day,new,HRSA 发布修订后的试点通知。,,,true,false,,2026-12-01T17:34:41.784Z,SRC-77afd975
 CHG-81fc4635,EVT-86fe8afb,EVT-86fe8afb,2026,year,new,Dexcom 发布通知（页面无具体日期）。,,,true,false,,2026-12-01T17:34:41.784Z,SRC-62e32cd3
+CHG-3d6531e4,EVT-86fe8afb,EVT-86fe8afb,2026-12-04,day,pending,监测到原文变化（+4/−6 行），例：Your voice matters. Take action now.,,,false,false,2026-12-04T18:54:15.065Z,2026-12-04T18:54:15.065Z,
+CHG-5e631ec9,EVT-87d35a36,EVT-87d35a36,2026-12-03,day,pending,Federal Register 刊登：Rule。规则筛选判定与药品商业相关，影响未经人工核实。,,,false,false,,2026-12-04T18:54:15.065Z,SRC-79575ee3
 CHG-e820c4ef,EVT-ad590d58,EVT-ad590d58,2026-10,month,pending,变更文件已挂出，内容未核读。,,,false,false,,2026-12-01T17:34:41.784Z,SRC-96c176ff
 CHG-35e620a7,EVT-b582b325,EVT-b582b325,2026-11-30,day,pending,媒体展望文章提及 MFN 立法化可能性；原文付费墙。,,,false,false,,2026-12-01T17:34:41.784Z,SRC-554661fc
 CHG-9b7d8a66,EVT-b6b574d7,EVT-b6b574d7,2026-11-23,day,new,FDA 公告“First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years”。,,,true,false,,2026-12-01T17:34:41.784Z,SRC-bbd7b13c

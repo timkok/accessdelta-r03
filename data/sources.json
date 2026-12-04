@@ -426,5 +426,60 @@
     "access": "read",
     "locator": "Medical Policy Update Bulletin 列表（只显示日期，无时刻）",
     "first_seen": "2026-12-01T23:56:56.840Z"
+  },
+  {
+    "id": "SRC-e3bdc2c7",
+    "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+    "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+    "title": "Administrative Detention of Tobacco Products",
+    "doc_type": "official",
+    "pub_date": "2026-12-04",
+    "access": "read",
+    "locator": "91 FR 79551；DATES 段",
+    "first_seen": "2026-12-04T18:54:15.065Z"
+  },
+  {
+    "id": "SRC-4c1f46f9",
+    "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24603/astrazeneca-ab-determination-that-the-license-for-andexxa-coagulation-factor-xa-recombinant",
+    "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+    "title": "AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency",
+    "doc_type": "official",
+    "pub_date": "2026-12-04",
+    "access": "read",
+    "locator": "91 FR 79711；DATES 段",
+    "first_seen": "2026-12-04T18:54:15.065Z"
+  },
+  {
+    "id": "SRC-79575ee3",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+    "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+    "title": "Uniform Compliance Date for Food Labeling Regulations",
+    "doc_type": "official",
+    "pub_date": "2026-12-03",
+    "access": "read",
+    "locator": "91 FR 77774；DATES 段",
+    "first_seen": "2026-12-04T18:54:15.065Z"
+  },
+  {
+    "id": "SRC-d9c9efe0",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24479/section-505b2-applications-proposing-nonprescription-use-request-for-information",
+    "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+    "title": "Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information",
+    "doc_type": "official",
+    "pub_date": "2026-12-03",
+    "access": "read",
+    "locator": "91 FR 77855；DATES 段",
+    "first_seen": "2026-12-04T18:54:15.065Z"
+  },
+  {
+    "id": "SRC-1a918c42",
+    "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24478/e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation-guidance-for-industry",
+    "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+    "title": "E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
+    "doc_type": "official",
+    "pub_date": "2026-12-03",
+    "access": "read",
+    "locator": "91 FR 77858；DATES 段",
+    "first_seen": "2026-12-04T18:54:15.065Z"
   }
 ]

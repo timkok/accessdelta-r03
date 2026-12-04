@@ -106,21 +106,13 @@ Medicare-Medicaid coordination
 Back to
 menu
 section title h3
-Program Integrity Pillars for Medicaid and the Children’s Health Insurance Program (CHIP)
+Medicare-Medicaid Coordination Overview
 Qualified Medicare beneficiary program
-Resources
-Qualified Medicare beneficiary program
-Spotlight
-Events
 Financial alignment initiative
-Initiative to reduce avoidable hospitalizations
-Reports & Guidance
 Program of All-Inclusive Care for the Elderly (PACE)
-Reporting Fraud
 Resources for Medicare-Medicaid plans
-Program Integrity Pillars for Medicaid and the Children’s Health Insurance Program (CHIP)
-Healthcare Fraud Prevention Partnership
-Clinical Templates
+Medicaid Integrity Institute
+Integrated care resources
 Appeals & grievances
 Back to
 menu
@@ -221,6 +213,13 @@ menu
 section title h3
 Jimmo Settlement
 Ryan Settlement
+Program Integrity
+Back to
+menu
+section title h3
+Clinical Templates
+Healthcare Fraud Prevention Partnership
+Medicaid Integrity Institute
 Medicaid/CHIP
 Back to main menu
 section title h2
@@ -235,10 +234,13 @@ Medicare-Medicaid Coordination
 Back to
 menu
 section title h3
-Integrated care resources
-Initiative to reduce avoidable hospitalizations
+Medicare-Medicaid Coordination Overview
+Qualified Medicare beneficiary program
 Financial alignment initiative
+Program of All-Inclusive Care for the Elderly (PACE)
+Resources for Medicare-Medicaid plans
 Medicaid Integrity Institute
+Integrated care resources
 RG-Placeholder-1
 IC-Placeholder-2
 Community engagement support

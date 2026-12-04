@@ -344,5 +344,34 @@
       "changes": 30,
       "revisions": 38
     }
+  },
+  {
+    "run_id": "watch-20261204T185415-5a24",
+    "started_at": "2026-12-04T18:54:15.065Z",
+    "batches": [
+      {
+        "batch_id": "AUTO-watch-20261204T185415-5a24",
+        "hash": "58474f492218",
+        "status": "success",
+        "created": 5,
+        "updated": 2,
+        "unchanged": 0,
+        "sources_new": 5,
+        "errors": []
+      }
+    ],
+    "status": "success",
+    "finished_at": "2026-12-04T18:54:15.065Z",
+    "coverage": {
+      "from": "2026-12-01",
+      "to": "2026-12-04"
+    },
+    "totals": {
+      "events": 27,
+      "sources": 42,
+      "claims": 92,
+      "changes": 37,
+      "revisions": 45
+    }
   }
 ]

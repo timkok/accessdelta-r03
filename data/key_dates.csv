@@ -2,12 +2,16 @@ event_id,kind,date,precision,status,estimated,label,source_ids
 EVT-04093c01,announced,2026-11-05,day,,false,CMS 发布最终规则,SRC-295fe9d7
 EVT-04093c01,published,2026-11-09,day,,false,Federal Register 刊登（2026-22792）,SRC-8f10ce58
 EVT-04093c01,effective,2026-12-05,day,final,false,最终规则生效（Federal Register 原文）,SRC-295fe9d7; SRC-8f10ce58
+EVT-08725238,published,2026-12-03,day,,false,Federal Register 刊登（2026-24478）,SRC-1a918c42
 EVT-0e30ea05,published,2026-11-01,day,,false,11 月公告发布,SRC-0302e41f
 EVT-0e30ea05,effective,2026-12-01,day,final,false,IV 铁剂修订、Genglycos/Pasatru 新政策、疫苗政策修订生效,SRC-0302e41f
 EVT-1c683b0d,announced,2026-11-04,day,,false,CMS 发布最终规则,SRC-77eba3a4
 EVT-1c683b0d,payment_start,2027-01-01,day,final,false,CY2027 OPPS 支付年度开始（按日历年推断）,SRC-77eba3a4
+EVT-27997569,published,2026-12-03,day,,false,Federal Register 刊登（2026-24479）,SRC-d9c9efe0
+EVT-27997569,comment_close,2027-01-19,day,announced,false,意见截止（Federal Register）,SRC-d9c9efe0
 EVT-2f213c6b,published,2026-08,month,,false,排除清单文档版本 08/01/2026,SRC-2962c1ea
 EVT-2f213c6b,contract_year,2027-01-01,day,final,false,2027 NPF 生效,SRC-2962c1ea
+EVT-3807408a,published,2026-12-04,day,,false,Federal Register 刊登（2026-24603）,SRC-4c1f46f9
 EVT-47b03645,published,2026-12-01,day,,false,公告发布（具体时刻未知）,SRC-fe113e04
 EVT-47b03645,effective,2026-12-01,day,final,false,Rebyota、Review at Launch for New to Market Medications 更新生效,SRC-fe113e04
 EVT-47b03645,effective,2027-01-01,day,final,false,8 项修订与 3 项新药品政策生效,SRC-fe113e04
@@ -19,6 +23,8 @@ EVT-527c05a8,deadline,2027-03-01,day,final,false,厂商数据与公众意见提�
 EVT-57f964eb,announced,2026-11-27,day,,false,Federal Register 公开查阅归档（Filed 11-27-26 8:45 am）,SRC-22b03aae
 EVT-57f964eb,published,2026-11-30,day,,false,Federal Register 刊登（91 FR 77164）,SRC-22b03aae
 EVT-57f964eb,effective,2026-11-30,day,final,false,两项 NDA 批准撤销生效,SRC-22b03aae
+EVT-5888cbeb,published,2026-12-04,day,,false,Federal Register 刊登（2026-24659）,SRC-e3bdc2c7
+EVT-5888cbeb,comment_close,2027-02-02,day,proposed,false,意见截止（Federal Register）,SRC-e3bdc2c7
 EVT-5f06009b,announced,2026-11-23,day,,false,CMS 公布谈判结果,SRC-f9080de1
 EVT-5f06009b,deadline,2027-03-01,day,final,false,CMS 公布每个 MFP 的解释说明,SRC-ae6524c6
 EVT-5f06009b,payment_start,2028-01-01,day,final,false,MFP 开始适用（价格适用年度 2028）,SRC-f5274f15
@@ -27,6 +33,9 @@ EVT-846a19a3,effective,2027-01-01,day,pending_approval,false,PDL 变更生效（
 EVT-85d3bbe9,published,2026-08-03,day,,false,Federal Register 通知（2026-15633）,SRC-09a08b45
 EVT-85d3bbe9,effective,2027-01-01,day,final,false,试点生效（Federal Register 原文）,SRC-09a08b45
 EVT-86fe8afb,contract_year,2027-01-01,day,final,false,受影响处方集改为 Libre 独家,SRC-62e32cd3
+EVT-87d35a36,published,2026-12-03,day,,false,Federal Register 刊登（2026-24517）,SRC-79575ee3
+EVT-87d35a36,effective,2026-12-03,day,final,false,生效日（Federal Register）,SRC-79575ee3
+EVT-87d35a36,comment_close,2027-02-01,day,final,false,意见截止（Federal Register）,SRC-79575ee3
 EVT-ad590d58,effective,2027-01-01,day,final,false,AHCCCS 首选药品变更生效,SRC-96c176ff
 EVT-ad590d58,event,2027-01-26,day,,false,下一次 P&T 会议（线上）,SRC-96c176ff
 EVT-b6b574d7,event,2026-11-24,day,,false,Ekitna 批准,SRC-7502221b

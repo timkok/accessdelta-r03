@@ -1,11 +1,36 @@
 {
   "as_of": {
-    "date": "2026-12-01",
-    "label": "2026-12-01 19:00",
-    "cutoffISO": "2026-12-02T00:00:43.462Z"
+    "date": "2026-12-04",
+    "label": "2026-12-04 13:54",
+    "cutoffISO": "2026-12-04T18:54:15.065Z"
   },
-  "generated_at": "2026-12-02T00:08:54.572Z",
+  "generated_at": "2026-12-04T18:54:18.547Z",
   "edition": {
+    "run_id": "watch-20261204T185415-5a24",
+    "mode": "full",
+    "ci": {
+      "provider": "GitHub Actions",
+      "run_id": "47402586899",
+      "url": "https://github.com/timkok/accessdelta-r03/actions/runs/47402586899",
+      "event": "schedule"
+    },
+    "last_complete_cutoff": "2026-12-04T18:54:15.065Z",
+    "status": "success",
+    "started_at": "2026-12-04T18:54:15.065Z",
+    "finished_at": "2026-12-04T18:54:18.475Z",
+    "window": {
+      "from": "2026-12-02T00:00:43.462Z",
+      "to": "2026-12-04T18:54:15.065Z"
+    },
+    "counts": {
+      "new": 0,
+      "substantive": 0,
+      "repeat": 5,
+      "pending": 7
+    },
+    "gaps": 0
+  },
+  "previous_edition": {
     "run_id": "watch-20261202T000043-7813",
     "mode": "full",
     "ci": {
@@ -30,54 +55,65 @@
     },
     "gaps": 0
   },
-  "previous_edition": {
-    "run_id": "watch-20261201T220634-4833",
-    "status": "success",
-    "started_at": "2026-12-01T22:06:34.666Z",
-    "finished_at": "2026-12-01T22:06:37.293Z",
-    "window": {
-      "from": "2026-12-01T22:05:06.553Z",
-      "to": "2026-12-01T22:06:34.666Z"
-    },
-    "counts": {
-      "new": 0,
-      "substantive": 0,
-      "repeat": 5,
-      "pending": 0
-    },
-    "gaps": 0
-  },
   "since_last": {
     "counts": {
       "new": 0,
-      "substantive": 1,
-      "backfill": 1,
+      "substantive": 0,
+      "backfill": 0,
       "repeat": 0,
-      "pending": 0,
-      "evidence": 1
+      "pending": 7,
+      "evidence": 0
     },
-    "total": 3,
+    "total": 7,
     "items": [
       {
-        "kind": "substantive",
-        "date": "2026-12-01",
-        "event_id": "EVT-57f964eb",
-        "title": "FDA 撤销 Oxbryta（voxelotor）两项 NDA 批准，2026-11-30 生效：2024 年 9 月撤市后的法律收尾",
-        "revision": 2
+        "kind": "pending",
+        "date": "2026-12-04",
+        "event_id": "EVT-86fe8afb",
+        "title": "CVS Caremark / Aetna Commercial 部分处方集 2027 年 CGM 由 Dexcom 独家改为 FreeStyle Libre 独家（厂商披露）",
+        "change_id": "CHG-3d6531e4"
       },
       {
-        "kind": "backfill",
-        "date": "2024-09-26",
-        "event_id": "EVT-57f964eb",
-        "title": "FDA 撤销 Oxbryta（voxelotor）两项 NDA 批准，2026-11-30 生效：2024 年 9 月撤市后的法律收尾",
-        "change_id": "CHG-fec7a0d9"
+        "kind": "pending",
+        "date": "2026-12-04",
+        "event_id": "EVT-5f06009b",
+        "title": "CMS 公布第三轮（IPAY 2028）13 个药品的 Medicare 谈判价格（MFP），首次含 Part B",
+        "change_id": "CHG-2ff19e17"
       },
       {
-        "kind": "evidence",
-        "date": "2026-08-04",
-        "event_id": "EVT-57f964eb",
-        "title": "FDA 撤销 Oxbryta（voxelotor）两项 NDA 批准，2026-11-30 生效：2024 年 9 月撤市后的法律收尾",
-        "change_id": "CHG-3a096801"
+        "kind": "pending",
+        "date": "2026-12-04",
+        "event_id": "EVT-5888cbeb",
+        "title": "［自动发现·待核实影响］Administrative Detention of Tobacco Products",
+        "change_id": "CHG-3be174bf"
+      },
+      {
+        "kind": "pending",
+        "date": "2026-12-04",
+        "event_id": "EVT-3807408a",
+        "title": "［自动发现·待核实影响］AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency",
+        "change_id": "CHG-4414db1d"
+      },
+      {
+        "kind": "pending",
+        "date": "2026-12-03",
+        "event_id": "EVT-87d35a36",
+        "title": "［自动发现·待核实影响］Uniform Compliance Date for Food Labeling Regulations",
+        "change_id": "CHG-5e631ec9"
+      },
+      {
+        "kind": "pending",
+        "date": "2026-12-03",
+        "event_id": "EVT-27997569",
+        "title": "［自动发现·待核实影响］Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information",
+        "change_id": "CHG-28211e16"
+      },
+      {
+        "kind": "pending",
+        "date": "2026-12-03",
+        "event_id": "EVT-08725238",
+        "title": "［自动发现·待核实影响］E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
+        "change_id": "CHG-ef8b5aba"
       }
     ]
   },
@@ -86,71 +122,14 @@
     "change_id": "CHG-538b335b",
     "considered": 1,
     "window": [
-      "2026-11-25",
-      "2026-12-01"
+      "2026-11-28",
+      "2026-12-04"
     ]
   },
   "prep": {
-    "from": "2026-12-01",
-    "to": "2027-03-01",
-    "today": [
-      {
-        "event": {
-          "id": "EVT-47b03645",
-          "title": "UnitedHealthcare 商业保险 12 月医疗政策公告：8 项医疗福利药品政策修订、3 项新政策于 2027-01-01 生效"
-        },
-        "date": {
-          "kind": "effective",
-          "date": "2026-12-01",
-          "label": "Rebyota、Review at Launch for New to Market Medications 更新生效",
-          "status": "final",
-          "estimated": false,
-          "source_ids": [
-            "SRC-fe113e04"
-          ]
-        },
-        "sortKey": "2026-12-01",
-        "precision": "day",
-        "today": true,
-        "daysAway": 0,
-        "isFinal": true,
-        "partialOverlap": false,
-        "prep": {
-          "who": "Market Access/Payer 团队、患者服务/Hub",
-          "what": "打开 UHC 完整版 December 2026 Medical Policy Update Bulletin 与各政策 PDF 的“Policy History/Revision Information”。",
-          "by": "2026-12-01",
-          "derived": true
-        }
-      },
-      {
-        "event": {
-          "id": "EVT-0e30ea05",
-          "title": "今日生效：UHC 商业保险静脉铁剂（Injectafer、Monoferric）政策修订，Genglycos、Pasatru 新政策"
-        },
-        "date": {
-          "kind": "effective",
-          "date": "2026-12-01",
-          "label": "IV 铁剂修订、Genglycos/Pasatru 新政策、疫苗政策修订生效",
-          "status": "final",
-          "estimated": false,
-          "source_ids": [
-            "SRC-0302e41f"
-          ]
-        },
-        "sortKey": "2026-12-01",
-        "precision": "day",
-        "today": true,
-        "daysAway": 0,
-        "isFinal": true,
-        "partialOverlap": false,
-        "prep": {
-          "who": "Market Access/Payer 团队、患者服务/Hub",
-          "what": "打开 UHC IV Iron 政策 PDF 的修订记录。",
-          "by": "2026-12-01",
-          "derived": true
-        }
-      }
-    ],
+    "from": "2026-12-04",
+    "to": "2027-03-04",
+    "today": [],
     "final90": [
       {
         "event": {
@@ -171,7 +150,7 @@
         "sortKey": "2026-12-05",
         "precision": "day",
         "today": false,
-        "daysAway": 4,
+        "daysAway": 1,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -200,7 +179,7 @@
         "sortKey": "2026-12-10",
         "precision": "day",
         "today": false,
-        "daysAway": 9,
+        "daysAway": 6,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -229,7 +208,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -258,7 +237,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -286,7 +265,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -314,7 +293,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -342,7 +321,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -370,7 +349,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -399,7 +378,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -428,7 +407,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -457,7 +436,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -485,13 +464,41 @@
         "sortKey": "2027-01-15",
         "precision": "day",
         "today": false,
-        "daysAway": 45,
+        "daysAway": 42,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
           "who": "政府事务/政策、定价与合同",
           "what": "2027-02-01 查看 CMS 公布的入选清单与前 30 名候选清单。",
           "by": "2027-01-15",
+          "derived": true
+        }
+      },
+      {
+        "event": {
+          "id": "EVT-87d35a36",
+          "title": "［自动发现·待核实影响］Uniform Compliance Date for Food Labeling Regulations"
+        },
+        "date": {
+          "kind": "comment_close",
+          "date": "2027-02-01",
+          "label": "意见截止（Federal Register）",
+          "status": "final",
+          "estimated": false,
+          "source_ids": [
+            "SRC-79575ee3"
+          ]
+        },
+        "sortKey": "2027-02-01",
+        "precision": "day",
+        "today": false,
+        "daysAway": 59,
+        "isFinal": true,
+        "partialOverlap": false,
+        "prep": {
+          "who": "政府事务/政策",
+          "what": "阅读 https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+          "by": "2027-02-01",
           "derived": true
         }
       },
@@ -513,7 +520,7 @@
         "sortKey": "2027-02-01",
         "precision": "day",
         "today": false,
-        "daysAway": 62,
+        "daysAway": 59,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -542,7 +549,7 @@
         "sortKey": "2027-02-28",
         "precision": "day",
         "today": false,
-        "daysAway": 89,
+        "daysAway": 86,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -571,7 +578,7 @@
         "sortKey": "2027-03-01",
         "precision": "day",
         "today": false,
-        "daysAway": 90,
+        "daysAway": 87,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -600,7 +607,7 @@
         "sortKey": "2027-03-01",
         "precision": "day",
         "today": false,
-        "daysAway": 90,
+        "daysAway": 87,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -628,12 +635,12 @@
             "SRC-73e79a2c"
           ]
         },
-        "sortKey": "2026-12-01",
+        "sortKey": "2026-12-04",
         "precision": "month",
         "today": false,
         "daysAway": null,
         "isFinal": false,
-        "partialOverlap": false,
+        "partialOverlap": true,
         "prep": {
           "who": "定价与合同、财务/预测",
           "what": "关注 FDA 对 ABP 206 的行动（2026 年底）；2027-02-01 CMS 清单中 Opdivo 是否入选或被延迟。",
@@ -659,7 +666,7 @@
         "sortKey": "2026-12-15",
         "precision": "day",
         "today": false,
-        "daysAway": 14,
+        "daysAway": 11,
         "isFinal": false,
         "partialOverlap": false,
         "prep": {
@@ -688,7 +695,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 31,
+        "daysAway": 28,
         "isFinal": false,
         "partialOverlap": false,
         "prep": {
@@ -773,13 +780,69 @@
         "sortKey": "2027-01-19",
         "precision": "day",
         "today": false,
-        "daysAway": 49,
+        "daysAway": 46,
         "isFinal": false,
         "partialOverlap": false,
         "prep": {
           "who": "Market Access/Payer 团队、定价与合同",
           "what": "读取 Federal Register 2026-23960 全文 Section II 中 Part D 条款与影响分析（RIA）。",
           "by": "2027-01-19",
+          "derived": true
+        }
+      },
+      {
+        "event": {
+          "id": "EVT-27997569",
+          "title": "［自动发现·待核实影响］Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information"
+        },
+        "date": {
+          "kind": "comment_close",
+          "date": "2027-01-19",
+          "label": "意见截止（Federal Register）",
+          "status": "announced",
+          "estimated": false,
+          "source_ids": [
+            "SRC-d9c9efe0"
+          ]
+        },
+        "sortKey": "2027-01-19",
+        "precision": "day",
+        "today": false,
+        "daysAway": 46,
+        "isFinal": false,
+        "partialOverlap": false,
+        "prep": {
+          "who": "政府事务/政策",
+          "what": "阅读 https://www.federalregister.gov/documents/2026/12/03/2026-24479/section-505b2-applications-proposing-nonprescription-use-request-for-information",
+          "by": "2027-01-19",
+          "derived": true
+        }
+      },
+      {
+        "event": {
+          "id": "EVT-5888cbeb",
+          "title": "［自动发现·待核实影响］Administrative Detention of Tobacco Products"
+        },
+        "date": {
+          "kind": "comment_close",
+          "date": "2027-02-02",
+          "label": "意见截止（Federal Register）",
+          "status": "proposed",
+          "estimated": false,
+          "source_ids": [
+            "SRC-e3bdc2c7"
+          ]
+        },
+        "sortKey": "2027-02-02",
+        "precision": "day",
+        "today": false,
+        "daysAway": 60,
+        "isFinal": false,
+        "partialOverlap": false,
+        "prep": {
+          "who": "政府事务/政策",
+          "what": "阅读 https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+          "by": "2027-02-02",
           "derived": true
         }
       }
@@ -793,7 +856,7 @@
       },
       "score": 18,
       "nf": {
-        "days": 31,
+        "days": 28,
         "d": {
           "kind": "contract_year",
           "date": "2027",
@@ -813,7 +876,7 @@
       },
       "score": 13,
       "nf": {
-        "days": 31,
+        "days": 28,
         "d": {
           "kind": "payment_start",
           "date": "2027-01-01",
@@ -833,7 +896,7 @@
       },
       "score": 13,
       "nf": {
-        "days": 31,
+        "days": 28,
         "d": {
           "kind": "effective",
           "date": "2027-01",

@@ -1,0 +1,505 @@
+{
+  "batch_id": "AUTO-watch-20261204T185415-5a24",
+  "collected_at": "2026-12-04T18:54:15.065Z",
+  "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+  },
+  "sources": [
+    {
+      "key": "fr-2026-24659",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+      "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+      "title": "Administrative Detention of Tobacco Products",
+      "doc_type": "official",
+      "pub_date": "2026-12-04",
+      "access": "read",
+      "locator": "91 FR 79551；DATES 段"
+    },
+    {
+      "key": "fr-2026-24603",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24603/astrazeneca-ab-determination-that-the-license-for-andexxa-coagulation-factor-xa-recombinant",
+      "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+      "title": "AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency",
+      "doc_type": "official",
+      "pub_date": "2026-12-04",
+      "access": "read",
+      "locator": "91 FR 79711；DATES 段"
+    },
+    {
+      "key": "fr-2026-24517",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations",
+      "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+      "title": "Uniform Compliance Date for Food Labeling Regulations",
+      "doc_type": "official",
+      "pub_date": "2026-12-03",
+      "access": "read",
+      "locator": "91 FR 77774；DATES 段"
+    },
+    {
+      "key": "fr-2026-24479",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24479/section-505b2-applications-proposing-nonprescription-use-request-for-information",
+      "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+      "title": "Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information",
+      "doc_type": "official",
+      "pub_date": "2026-12-03",
+      "access": "read",
+      "locator": "91 FR 77855；DATES 段"
+    },
+    {
+      "key": "fr-2026-24478",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24478/e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation-guidance-for-industry",
+      "publisher": "Federal Register（Health and Human Services Department、Food and Drug Administration）",
+      "title": "E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
+      "doc_type": "official",
+      "pub_date": "2026-12-03",
+      "access": "read",
+      "locator": "91 FR 77858；DATES 段"
+    }
+  ],
+  "events": [
+    {
+      "key": "fr-2026-24659",
+      "title": "［自动发现·待核实影响］Administrative Detention of Tobacco Products",
+      "summary": "The Food and Drug Administration is proposing to establish requirements for the administrative detention of tobacco products believed to be adulterated or misbranded under the Federal Food, Drug, and Cosmetic Act. This action, if finalized, will allow FDA to detain such products if encountered during inspections of facilities or vehicles where tobacco products are manufactured, processed, packed, held, or transported for introduction into interstate commerce or after such introduction. FDA is taking this action to protect the public health by establishing procedures to prevent distribution or use of these products while FDA considers further action, including legal action, where appropriate.",
+      "event_date": {
+        "date": "2026-12-04",
+        "kind": "published"
+      },
+      "policy_status": "proposed",
+      "evidence": "B",
+      "impact": 2,
+      "auto": true,
+      "topics": [
+        "自动发现"
+      ],
+      "channels": [],
+      "audiences": [
+        "政府事务/政策"
+      ],
+      "companies": [],
+      "products": [],
+      "payers": [],
+      "key_dates": [
+        {
+          "kind": "published",
+          "date": "2026-12-04",
+          "label": "Federal Register 刊登（2026-24659）",
+          "source_keys": [
+            "fr-2026-24659"
+          ]
+        },
+        {
+          "kind": "comment_close",
+          "date": "2027-02-02",
+          "label": "意见截止（Federal Register）",
+          "status": "proposed",
+          "source_keys": [
+            "fr-2026-24659"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "key": "found",
+          "date": "2026-12-04",
+          "type": "pending",
+          "summary": "Federal Register 刊登：Proposed Rule。规则筛选判定与药品商业相关，影响未经人工核实。",
+          "source_keys": [
+            "fr-2026-24659"
+          ],
+          "changes_judgment": false
+        }
+      ],
+      "claims": [
+        {
+          "key": "c1",
+          "text": "The Food and Drug Administration is proposing to establish requirements for the administrative detention of tobacco products believed to be adulterated or misbranded under the Federal Food, Drug, and Cosmetic Act. This action, if finalized, will allow FDA to detain such products if encountered during inspections of facilities or vehicles where tobacco products are manufactured, processed, packed, ",
+          "kind": "fact",
+          "source_keys": [
+            "fr-2026-24659"
+          ],
+          "locator": "91 FR 79551"
+        }
+      ],
+      "analysis": {
+        "fact": "Administrative Detention of Tobacco Products",
+        "prior": "未自动判定（需人工核对此前状态）",
+        "baseline_verified": false,
+        "delta": "新文件出现；差异待核实",
+        "mechanism": "待核实",
+        "implication": "商业影响待核实（规则引擎不做推断）",
+        "next_check": "阅读 https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products"
+      },
+      "uncertainty": {
+        "known": "文件类型 Proposed Rule；91 FR 79551",
+        "missing": "具体商业影响与适用产品",
+        "decision_at_risk": "待评估",
+        "next_doc": {
+          "agency": "Federal Register",
+          "document": "2026-24659"
+        }
+      },
+      "misread": "自动发现条目只说明“出现了相关文件”，尚未判断商业影响。"
+    },
+    {
+      "key": "fr-2026-24603",
+      "title": "［自动发现·待核实影响］AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the revocation of the biologics license for ANDEXXA (coagulation factor Xa (recombinant), inactivated-zhzo) (a recombinant modified human factor Xa (FXa) protein). AstraZeneca AB requested revocation of the biologics license and has waived its opportunity for a hearing. FDA has determined that the biologics license for ANDEXXA was revoked for reasons of safety, purity or potency.",
+      "event_date": {
+        "date": "2026-12-04",
+        "kind": "published"
+      },
+      "policy_status": "announced",
+      "evidence": "B",
+      "impact": 2,
+      "auto": true,
+      "topics": [
+        "自动发现"
+      ],
+      "channels": [],
+      "audiences": [
+        "政府事务/政策"
+      ],
+      "companies": [],
+      "products": [],
+      "payers": [],
+      "key_dates": [
+        {
+          "kind": "published",
+          "date": "2026-12-04",
+          "label": "Federal Register 刊登（2026-24603）",
+          "source_keys": [
+            "fr-2026-24603"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "key": "found",
+          "date": "2026-12-04",
+          "type": "pending",
+          "summary": "Federal Register 刊登：Notice。规则筛选判定与药品商业相关，影响未经人工核实。",
+          "source_keys": [
+            "fr-2026-24603"
+          ],
+          "changes_judgment": false
+        }
+      ],
+      "claims": [
+        {
+          "key": "c1",
+          "text": "The Food and Drug Administration (FDA or Agency) is announcing the revocation of the biologics license for ANDEXXA (coagulation factor Xa (recombinant), inactivated-zhzo) (a recombinant modified human factor Xa (FXa) protein). AstraZeneca AB requested revocation of the biologics license and has waived its opportunity for a hearing. FDA has determined that the biologics license for ANDEXXA was revo",
+          "kind": "fact",
+          "source_keys": [
+            "fr-2026-24603"
+          ],
+          "locator": "91 FR 79711"
+        }
+      ],
+      "analysis": {
+        "fact": "AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency",
+        "prior": "未自动判定（需人工核对此前状态）",
+        "baseline_verified": false,
+        "delta": "新文件出现；差异待核实",
+        "mechanism": "待核实",
+        "implication": "商业影响待核实（规则引擎不做推断）",
+        "next_check": "阅读 https://www.federalregister.gov/documents/2026/12/04/2026-24603/astrazeneca-ab-determination-that-the-license-for-andexxa-coagulation-factor-xa-recombinant"
+      },
+      "uncertainty": {
+        "known": "文件类型 Notice；91 FR 79711",
+        "missing": "具体商业影响与适用产品",
+        "decision_at_risk": "待评估",
+        "next_doc": {
+          "agency": "Federal Register",
+          "document": "2026-24603"
+        }
+      },
+      "misread": "自动发现条目只说明“出现了相关文件”，尚未判断商业影响。"
+    },
+    {
+      "key": "fr-2026-24517",
+      "title": "［自动发现·待核实影响］Uniform Compliance Date for Food Labeling Regulations",
+      "summary": "The Food and Drug Administration (FDA or we) is establishing January 1, 2030, as the uniform compliance date for food labeling regulations that are published on or after January 1, 2027, and on or before December 31, 2028. We periodically announce uniform compliance dates for new food labeling requirements to minimize the economic impact of labeling changes.",
+      "event_date": {
+        "date": "2026-12-03",
+        "kind": "published"
+      },
+      "policy_status": "final",
+      "evidence": "B",
+      "impact": 2,
+      "auto": true,
+      "topics": [
+        "自动发现"
+      ],
+      "channels": [],
+      "audiences": [
+        "政府事务/政策"
+      ],
+      "companies": [],
+      "products": [],
+      "payers": [],
+      "key_dates": [
+        {
+          "kind": "published",
+          "date": "2026-12-03",
+          "label": "Federal Register 刊登（2026-24517）",
+          "source_keys": [
+            "fr-2026-24517"
+          ]
+        },
+        {
+          "kind": "effective",
+          "date": "2026-12-03",
+          "label": "生效日（Federal Register）",
+          "status": "final",
+          "source_keys": [
+            "fr-2026-24517"
+          ]
+        },
+        {
+          "kind": "comment_close",
+          "date": "2027-02-01",
+          "label": "意见截止（Federal Register）",
+          "status": "final",
+          "source_keys": [
+            "fr-2026-24517"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "key": "found",
+          "date": "2026-12-03",
+          "type": "pending",
+          "summary": "Federal Register 刊登：Rule。规则筛选判定与药品商业相关，影响未经人工核实。",
+          "source_keys": [
+            "fr-2026-24517"
+          ],
+          "changes_judgment": false
+        }
+      ],
+      "claims": [
+        {
+          "key": "c1",
+          "text": "The Food and Drug Administration (FDA or we) is establishing January 1, 2030, as the uniform compliance date for food labeling regulations that are published on or after January 1, 2027, and on or before December 31, 2028. We periodically announce uniform compliance dates for new food labeling requirements to minimize the economic impact of labeling changes.",
+          "kind": "fact",
+          "source_keys": [
+            "fr-2026-24517"
+          ],
+          "locator": "91 FR 77774"
+        }
+      ],
+      "analysis": {
+        "fact": "Uniform Compliance Date for Food Labeling Regulations",
+        "prior": "未自动判定（需人工核对此前状态）",
+        "baseline_verified": false,
+        "delta": "新文件出现；差异待核实",
+        "mechanism": "待核实",
+        "implication": "商业影响待核实（规则引擎不做推断）",
+        "next_check": "阅读 https://www.federalregister.gov/documents/2026/12/03/2026-24517/uniform-compliance-date-for-food-labeling-regulations"
+      },
+      "uncertainty": {
+        "known": "文件类型 Rule；91 FR 77774",
+        "missing": "具体商业影响与适用产品",
+        "decision_at_risk": "待评估",
+        "next_doc": {
+          "agency": "Federal Register",
+          "document": "2026-24517"
+        }
+      },
+      "misread": "自动发现条目只说明“出现了相关文件”，尚未判断商业影响。"
+    },
+    {
+      "key": "fr-2026-24479",
+      "title": "［自动发现·待核实影响］Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information",
+      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing a request for information from the public regarding new drug applications (NDAs) submitted pursuant to section 505(b)(2) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) that propose nonprescription use of a drug where that drug has been previously approved for prescription use in an application held by another applicant. The Agency will consider comments received from the public to inform its consideration of such 505(b)(2) NDAs, as well as determining whether to take additional steps, including issuing guidance on this issue.",
+      "event_date": {
+        "date": "2026-12-03",
+        "kind": "published"
+      },
+      "policy_status": "announced",
+      "evidence": "B",
+      "impact": 2,
+      "auto": true,
+      "topics": [
+        "自动发现"
+      ],
+      "channels": [],
+      "audiences": [
+        "政府事务/政策"
+      ],
+      "companies": [],
+      "products": [],
+      "payers": [],
+      "key_dates": [
+        {
+          "kind": "published",
+          "date": "2026-12-03",
+          "label": "Federal Register 刊登（2026-24479）",
+          "source_keys": [
+            "fr-2026-24479"
+          ]
+        },
+        {
+          "kind": "comment_close",
+          "date": "2027-01-19",
+          "label": "意见截止（Federal Register）",
+          "status": "announced",
+          "source_keys": [
+            "fr-2026-24479"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "key": "found",
+          "date": "2026-12-03",
+          "type": "pending",
+          "summary": "Federal Register 刊登：Notice。规则筛选判定与药品商业相关，影响未经人工核实。",
+          "source_keys": [
+            "fr-2026-24479"
+          ],
+          "changes_judgment": false
+        }
+      ],
+      "claims": [
+        {
+          "key": "c1",
+          "text": "The Food and Drug Administration (FDA, the Agency, or we) is announcing a request for information from the public regarding new drug applications (NDAs) submitted pursuant to section 505(b)(2) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) that propose nonprescription use of a drug where that drug has been previously approved for prescription use in an application held by another applicant",
+          "kind": "fact",
+          "source_keys": [
+            "fr-2026-24479"
+          ],
+          "locator": "91 FR 77855"
+        }
+      ],
+      "analysis": {
+        "fact": "Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information",
+        "prior": "未自动判定（需人工核对此前状态）",
+        "baseline_verified": false,
+        "delta": "新文件出现；差异待核实",
+        "mechanism": "待核实",
+        "implication": "商业影响待核实（规则引擎不做推断）",
+        "next_check": "阅读 https://www.federalregister.gov/documents/2026/12/03/2026-24479/section-505b2-applications-proposing-nonprescription-use-request-for-information"
+      },
+      "uncertainty": {
+        "known": "文件类型 Notice；91 FR 77855",
+        "missing": "具体商业影响与适用产品",
+        "decision_at_risk": "待评估",
+        "next_doc": {
+          "agency": "Federal Register",
+          "document": "2026-24479"
+        }
+      },
+      "misread": "自动发现条目只说明“出现了相关文件”，尚未判断商业影响。"
+    },
+    {
+      "key": "fr-2026-24478",
+      "title": "［自动发现·待核实影响］E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"E6(R3) Good Clinical Practice: Annex 2.\" The guidance was prepared under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). The guidance provides additional considerations for the application of good clinical practice across various trial designs and data sources, specifically addressing trials incorporating decentralized and pragmatic elements and the use of real-world data. This guidance highlights the importance of quality by design, including the prioritization of efforts and resources on critical attributes of the trial that may impact the protection of participants and the reliability of results. The guidance is intended to support the use of innovative trial design and technologies by providing a risk-proportionate, quality-focused framework consistent with good clinical practice. The guidance finalizes the draft guidance of the same title issued on December 30, 2024, and represents the second annex to E6(R3) Good Clinical Practice. This final guidance for Annex 2 is being published as a combined document with the E6(R3) Good Clinical Practice Principles and Annex 1, which was previously published as a final guidance on September 9, 2025.",
+      "event_date": {
+        "date": "2026-12-03",
+        "kind": "published"
+      },
+      "policy_status": "announced",
+      "evidence": "B",
+      "impact": 2,
+      "auto": true,
+      "topics": [
+        "自动发现"
+      ],
+      "channels": [],
+      "audiences": [
+        "政府事务/政策"
+      ],
+      "companies": [],
+      "products": [],
+      "payers": [],
+      "key_dates": [
+        {
+          "kind": "published",
+          "date": "2026-12-03",
+          "label": "Federal Register 刊登（2026-24478）",
+          "source_keys": [
+            "fr-2026-24478"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "key": "found",
+          "date": "2026-12-03",
+          "type": "pending",
+          "summary": "Federal Register 刊登：Notice。规则筛选判定与药品商业相关，影响未经人工核实。",
+          "source_keys": [
+            "fr-2026-24478"
+          ],
+          "changes_judgment": false
+        }
+      ],
+      "claims": [
+        {
+          "key": "c1",
+          "text": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"E6(R3) Good Clinical Practice: Annex 2.\" The guidance was prepared under the auspices of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH). The guidance provides additional considerations for the application of good cli",
+          "kind": "fact",
+          "source_keys": [
+            "fr-2026-24478"
+          ],
+          "locator": "91 FR 77858"
+        }
+      ],
+      "analysis": {
+        "fact": "E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
+        "prior": "未自动判定（需人工核对此前状态）",
+        "baseline_verified": false,
+        "delta": "新文件出现；差异待核实",
+        "mechanism": "待核实",
+        "implication": "商业影响待核实（规则引擎不做推断）",
+        "next_check": "阅读 https://www.federalregister.gov/documents/2026/12/03/2026-24478/e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation-guidance-for-industry"
+      },
+      "uncertainty": {
+        "known": "文件类型 Notice；91 FR 77858",
+        "missing": "具体商业影响与适用产品",
+        "decision_at_risk": "待评估",
+        "next_doc": {
+          "agency": "Federal Register",
+          "document": "2026-24478"
+        }
+      },
+      "misread": "自动发现条目只说明“出现了相关文件”，尚未判断商业影响。"
+    },
+    {
+      "key": "ipay2028-negotiated-prices",
+      "revision_note": "自动监测：CMS Selected Drugs and Negotiated Prices 页面 文本变化（待核实）",
+      "changes": [
+        {
+          "key": "watch-af85cfd834",
+          "date": "2026-12-04",
+          "type": "pending",
+          "time_unverified": false,
+          "published_at": "2026-12-04T18:54:15.065Z",
+          "summary": "监测到原文变化（+2/−6 行），例：Medicare-Medicaid Coordination Overview",
+          "source_keys": [],
+          "changes_judgment": false
+        }
+      ]
+    },
+    {
+      "key": "cvs-aetna-cgm-libre",
+      "revision_note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）",
+      "changes": [
+        {
+          "key": "watch-f2eaf79e98",
+          "date": "2026-12-04",
+          "type": "pending",
+          "time_unverified": false,
+          "published_at": "2026-12-04T18:54:15.065Z",
+          "summary": "监测到原文变化（+4/−6 行），例：Your voice matters. Take action now.",
+          "source_keys": [],
+          "changes_judgment": false
+        }
+      ]
+    }
+  ]
+}

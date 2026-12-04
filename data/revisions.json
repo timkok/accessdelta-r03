@@ -36,6 +36,21 @@
     ]
   },
   {
+    "event_id": "EVT-08725238",
+    "revisions": [
+      {
+        "rev": 1,
+        "at": "2026-12-04T18:54:15.065Z",
+        "run_id": "watch-20261204T185415-5a24",
+        "batch_id": "AUTO-watch-20261204T185415-5a24",
+        "fields": [
+          "(created)"
+        ],
+        "note": "首次录入"
+      }
+    ]
+  },
+  {
     "event_id": "EVT-0e30ea05",
     "revisions": [
       {
@@ -66,6 +81,21 @@
     ]
   },
   {
+    "event_id": "EVT-27997569",
+    "revisions": [
+      {
+        "rev": 1,
+        "at": "2026-12-04T18:54:15.065Z",
+        "run_id": "watch-20261204T185415-5a24",
+        "batch_id": "AUTO-watch-20261204T185415-5a24",
+        "fields": [
+          "(created)"
+        ],
+        "note": "首次录入"
+      }
+    ]
+  },
+  {
     "event_id": "EVT-2f213c6b",
     "revisions": [
       {
@@ -87,6 +117,21 @@
           "prep"
         ],
         "note": "字段更新"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-3807408a",
+    "revisions": [
+      {
+        "rev": 1,
+        "at": "2026-12-04T18:54:15.065Z",
+        "run_id": "watch-20261204T185415-5a24",
+        "batch_id": "AUTO-watch-20261204T185415-5a24",
+        "fields": [
+          "(created)"
+        ],
+        "note": "首次录入"
       }
     ]
   },
@@ -190,6 +235,21 @@
     ]
   },
   {
+    "event_id": "EVT-5888cbeb",
+    "revisions": [
+      {
+        "rev": 1,
+        "at": "2026-12-04T18:54:15.065Z",
+        "run_id": "watch-20261204T185415-5a24",
+        "batch_id": "AUTO-watch-20261204T185415-5a24",
+        "fields": [
+          "(created)"
+        ],
+        "note": "首次录入"
+      }
+    ]
+  },
+  {
     "event_id": "EVT-5f06009b",
     "revisions": [
       {
@@ -214,6 +274,16 @@
         ],
         "note": "R03 复核：重开 CMS 事实表 PDF，价格单位（30 日供应）、适用期（CY 2028，2028-01-01 起）与对照列（CY2025 Medicare 毛成本）均与页面表述一致；精确到页的定位；补“按规格未核”的不确定性。",
         "kind": "minor"
+      },
+      {
+        "rev": 3,
+        "at": "2026-12-04T18:54:15.065Z",
+        "run_id": "watch-20261204T185415-5a24",
+        "batch_id": "AUTO-watch-20261204T185415-5a24",
+        "fields": [
+          "changes"
+        ],
+        "note": "自动监测：CMS Selected Drugs and Negotiated Prices 页面 文本变化（待核实）"
       }
     ]
   },
@@ -287,6 +357,31 @@
         "at": "2026-12-01T17:34:41.784Z",
         "run_id": "run-20261201T173441-2b6e",
         "batch_id": "R01-B001-initial-research",
+        "fields": [
+          "(created)"
+        ],
+        "note": "首次录入"
+      },
+      {
+        "rev": 2,
+        "at": "2026-12-04T18:54:15.065Z",
+        "run_id": "watch-20261204T185415-5a24",
+        "batch_id": "AUTO-watch-20261204T185415-5a24",
+        "fields": [
+          "changes"
+        ],
+        "note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）"
+      }
+    ]
+  },
+  {
+    "event_id": "EVT-87d35a36",
+    "revisions": [
+      {
+        "rev": 1,
+        "at": "2026-12-04T18:54:15.065Z",
+        "run_id": "watch-20261204T185415-5a24",
+        "batch_id": "AUTO-watch-20261204T185415-5a24",
         "fields": [
           "(created)"
         ],
