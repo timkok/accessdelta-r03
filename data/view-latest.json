@@ -1,11 +1,36 @@
 {
   "as_of": {
-    "date": "2026-12-04",
-    "label": "2026-12-04 13:54",
-    "cutoffISO": "2026-12-04T18:54:15.065Z"
+    "date": "2026-12-05",
+    "label": "2026-12-05 13:44",
+    "cutoffISO": "2026-12-05T18:44:28.640Z"
   },
-  "generated_at": "2026-12-04T18:54:18.547Z",
+  "generated_at": "2026-12-05T18:44:31.887Z",
   "edition": {
+    "run_id": "watch-20261205T184428-fcb7",
+    "mode": "full",
+    "ci": {
+      "provider": "GitHub Actions",
+      "run_id": "47555457266",
+      "url": "https://github.com/timkok/accessdelta-r03/actions/runs/47555457266",
+      "event": "schedule"
+    },
+    "last_complete_cutoff": "2026-12-05T18:44:28.640Z",
+    "status": "success",
+    "started_at": "2026-12-05T18:44:28.640Z",
+    "finished_at": "2026-12-05T18:44:31.816Z",
+    "window": {
+      "from": "2026-12-04T18:54:15.065Z",
+      "to": "2026-12-05T18:44:28.640Z"
+    },
+    "counts": {
+      "new": 0,
+      "substantive": 0,
+      "repeat": 12,
+      "pending": 1
+    },
+    "gaps": 0
+  },
+  "previous_edition": {
     "run_id": "watch-20261204T185415-5a24",
     "mode": "full",
     "ci": {
@@ -30,90 +55,23 @@
     },
     "gaps": 0
   },
-  "previous_edition": {
-    "run_id": "watch-20261202T000043-7813",
-    "mode": "full",
-    "ci": {
-      "provider": "GitHub Actions",
-      "run_id": "46774807246",
-      "url": "https://github.com/timkok/accessdelta-r03/actions/runs/46774807246",
-      "event": "workflow_dispatch"
-    },
-    "last_complete_cutoff": "2026-12-02T00:00:43.462Z",
-    "status": "success",
-    "started_at": "2026-12-02T00:00:43.462Z",
-    "finished_at": "2026-12-02T00:00:50.566Z",
-    "window": {
-      "from": "2026-12-01T22:06:34.666Z",
-      "to": "2026-12-02T00:00:43.462Z"
-    },
-    "counts": {
-      "new": 0,
-      "substantive": 0,
-      "repeat": 6,
-      "pending": 0
-    },
-    "gaps": 0
-  },
   "since_last": {
     "counts": {
       "new": 0,
       "substantive": 0,
       "backfill": 0,
       "repeat": 0,
-      "pending": 7,
+      "pending": 1,
       "evidence": 0
     },
-    "total": 7,
+    "total": 1,
     "items": [
       {
         "kind": "pending",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "event_id": "EVT-86fe8afb",
         "title": "CVS Caremark / Aetna Commercial 部分处方集 2027 年 CGM 由 Dexcom 独家改为 FreeStyle Libre 独家（厂商披露）",
-        "change_id": "CHG-3d6531e4"
-      },
-      {
-        "kind": "pending",
-        "date": "2026-12-04",
-        "event_id": "EVT-5f06009b",
-        "title": "CMS 公布第三轮（IPAY 2028）13 个药品的 Medicare 谈判价格（MFP），首次含 Part B",
-        "change_id": "CHG-2ff19e17"
-      },
-      {
-        "kind": "pending",
-        "date": "2026-12-04",
-        "event_id": "EVT-5888cbeb",
-        "title": "［自动发现·待核实影响］Administrative Detention of Tobacco Products",
-        "change_id": "CHG-3be174bf"
-      },
-      {
-        "kind": "pending",
-        "date": "2026-12-04",
-        "event_id": "EVT-3807408a",
-        "title": "［自动发现·待核实影响］AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency",
-        "change_id": "CHG-4414db1d"
-      },
-      {
-        "kind": "pending",
-        "date": "2026-12-03",
-        "event_id": "EVT-87d35a36",
-        "title": "［自动发现·待核实影响］Uniform Compliance Date for Food Labeling Regulations",
-        "change_id": "CHG-5e631ec9"
-      },
-      {
-        "kind": "pending",
-        "date": "2026-12-03",
-        "event_id": "EVT-27997569",
-        "title": "［自动发现·待核实影响］Section 505(b)(2) Applications Proposing Nonprescription Use; Request for Information",
-        "change_id": "CHG-28211e16"
-      },
-      {
-        "kind": "pending",
-        "date": "2026-12-03",
-        "event_id": "EVT-08725238",
-        "title": "［自动发现·待核实影响］E6(R3) Good Clinical Practice: Annex 2; International Council for Harmonisation; Guidance for Industry; Availability",
-        "change_id": "CHG-ef8b5aba"
+        "change_id": "CHG-3f6ceb73"
       }
     ]
   },
@@ -122,15 +80,14 @@
     "change_id": "CHG-538b335b",
     "considered": 1,
     "window": [
-      "2026-11-28",
-      "2026-12-04"
+      "2026-11-29",
+      "2026-12-05"
     ]
   },
   "prep": {
-    "from": "2026-12-04",
-    "to": "2027-03-04",
-    "today": [],
-    "final90": [
+    "from": "2026-12-05",
+    "to": "2027-03-05",
+    "today": [
       {
         "event": {
           "id": "EVT-04093c01",
@@ -149,8 +106,8 @@
         },
         "sortKey": "2026-12-05",
         "precision": "day",
-        "today": false,
-        "daysAway": 1,
+        "today": true,
+        "daysAway": 0,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -160,7 +117,9 @@
           "what": "按最终规则文本更新 IPAY 2029 及以后周期的内部合规清单",
           "by": "2026-12-05"
         }
-      },
+      }
+    ],
+    "final90": [
       {
         "event": {
           "id": "EVT-527c05a8",
@@ -179,7 +138,7 @@
         "sortKey": "2026-12-10",
         "precision": "day",
         "today": false,
-        "daysAway": 6,
+        "daysAway": 5,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -208,7 +167,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -237,7 +196,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -265,7 +224,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -293,7 +252,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -321,7 +280,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -349,7 +308,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -378,7 +337,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -407,7 +366,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -436,7 +395,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -464,7 +423,7 @@
         "sortKey": "2027-01-15",
         "precision": "day",
         "today": false,
-        "daysAway": 42,
+        "daysAway": 41,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -492,7 +451,7 @@
         "sortKey": "2027-02-01",
         "precision": "day",
         "today": false,
-        "daysAway": 59,
+        "daysAway": 58,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -520,7 +479,7 @@
         "sortKey": "2027-02-01",
         "precision": "day",
         "today": false,
-        "daysAway": 59,
+        "daysAway": 58,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -549,7 +508,7 @@
         "sortKey": "2027-02-28",
         "precision": "day",
         "today": false,
-        "daysAway": 86,
+        "daysAway": 85,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -578,7 +537,7 @@
         "sortKey": "2027-03-01",
         "precision": "day",
         "today": false,
-        "daysAway": 87,
+        "daysAway": 86,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -607,7 +566,7 @@
         "sortKey": "2027-03-01",
         "precision": "day",
         "today": false,
-        "daysAway": 87,
+        "daysAway": 86,
         "isFinal": true,
         "partialOverlap": false,
         "prep": {
@@ -635,7 +594,7 @@
             "SRC-73e79a2c"
           ]
         },
-        "sortKey": "2026-12-04",
+        "sortKey": "2026-12-05",
         "precision": "month",
         "today": false,
         "daysAway": null,
@@ -666,7 +625,7 @@
         "sortKey": "2026-12-15",
         "precision": "day",
         "today": false,
-        "daysAway": 11,
+        "daysAway": 10,
         "isFinal": false,
         "partialOverlap": false,
         "prep": {
@@ -695,7 +654,7 @@
         "sortKey": "2027-01-01",
         "precision": "day",
         "today": false,
-        "daysAway": 28,
+        "daysAway": 27,
         "isFinal": false,
         "partialOverlap": false,
         "prep": {
@@ -780,7 +739,7 @@
         "sortKey": "2027-01-19",
         "precision": "day",
         "today": false,
-        "daysAway": 46,
+        "daysAway": 45,
         "isFinal": false,
         "partialOverlap": false,
         "prep": {
@@ -808,7 +767,7 @@
         "sortKey": "2027-01-19",
         "precision": "day",
         "today": false,
-        "daysAway": 46,
+        "daysAway": 45,
         "isFinal": false,
         "partialOverlap": false,
         "prep": {
@@ -836,7 +795,7 @@
         "sortKey": "2027-02-02",
         "precision": "day",
         "today": false,
-        "daysAway": 60,
+        "daysAway": 59,
         "isFinal": false,
         "partialOverlap": false,
         "prep": {
@@ -856,7 +815,7 @@
       },
       "score": 18,
       "nf": {
-        "days": 28,
+        "days": 27,
         "d": {
           "kind": "contract_year",
           "date": "2027",
@@ -876,7 +835,7 @@
       },
       "score": 13,
       "nf": {
-        "days": 28,
+        "days": 27,
         "d": {
           "kind": "payment_start",
           "date": "2027-01-01",
@@ -896,7 +855,7 @@
       },
       "score": 13,
       "nf": {
-        "days": 28,
+        "days": 27,
         "d": {
           "kind": "effective",
           "date": "2027-01",

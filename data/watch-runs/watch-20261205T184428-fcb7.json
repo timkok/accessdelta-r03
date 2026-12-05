@@ -1,0 +1,181 @@
+{
+  "run_id": "watch-20261205T184428-fcb7",
+  "mode": "full",
+  "trigger": "schedule",
+  "ci": {
+    "provider": "GitHub Actions",
+    "run_id": "47555457266",
+    "url": "https://github.com/timkok/accessdelta-r03/actions/runs/47555457266",
+    "event": "schedule"
+  },
+  "started_at": "2026-12-05T18:44:28.640Z",
+  "window": {
+    "from": "2026-12-04T18:54:15.065Z",
+    "to": "2026-12-05T18:44:28.640Z"
+  },
+  "sources": [
+    {
+      "id": "fr-cms",
+      "label": "Federal Register：CMS 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 1 份；已知/重复 1；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-fda",
+      "label": "Federal Register：FDA 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 7 份；已知/重复 7；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-hrsa",
+      "label": "Federal Register：HRSA 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 0 份；已知/重复 0；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-public-inspection",
+      "label": "Federal Register 公开查阅（次日刊登文件）",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 4 份；已知/重复 4；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fda-novel-2026",
+      "label": "FDA Novel Drug Approvals 2026 表",
+      "status": "changed_no_new_rows",
+      "model_calls": 0,
+      "detail": "表格行 57；新增 0（页面其他部分变化不计为新进展）",
+      "sha256": "ba98643df981dd22",
+      "bytes": 46202
+    },
+    {
+      "id": "uhc-commercial-bulletins",
+      "label": "UHC 商业保险医疗政策公告索引",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "内容哈希相同（sha256 7bfe257f5f94…，376170 字节）：跳过文本抽取、差异比对与模型复读",
+      "sha256": "7bfe257f5f9407fe",
+      "bytes": 376170,
+      "skipped_steps": [
+        "pdftotext/HTML 抽取",
+        "行级差异",
+        "规则判定",
+        "模型复读（本来就不调用）"
+      ]
+    },
+    {
+      "id": "cms-mfp-page",
+      "label": "CMS Selected Drugs and Negotiated Prices 页面",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "内容哈希相同（sha256 af85cfd834da…，220873 字节）：跳过文本抽取、差异比对与模型复读",
+      "sha256": "af85cfd834da6f88",
+      "bytes": 220873,
+      "skipped_steps": [
+        "pdftotext/HTML 抽取",
+        "行级差异",
+        "规则判定",
+        "模型复读（本来就不调用）"
+      ]
+    },
+    {
+      "id": "cms-4215f-timeline",
+      "label": "CMS IPAY 2029 时间表 PDF",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "内容哈希相同（sha256 d885734fae0f…，331227 字节）：跳过文本抽取、差异比对与模型复读",
+      "sha256": "d885734fae0fd937",
+      "bytes": 331227,
+      "skipped_steps": [
+        "pdftotext/HTML 抽取",
+        "行级差异",
+        "规则判定",
+        "模型复读（本来就不调用）"
+      ]
+    },
+    {
+      "id": "esi-npf-2027-exclusions",
+      "label": "Express Scripts 2027 NPF 排除清单 PDF",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "内容哈希相同（sha256 faf97cce4994…，716051 字节）：跳过文本抽取、差异比对与模型复读",
+      "sha256": "faf97cce4994a7c8",
+      "bytes": 716051,
+      "skipped_steps": [
+        "pdftotext/HTML 抽取",
+        "行级差异",
+        "规则判定",
+        "模型复读（本来就不调用）"
+      ]
+    },
+    {
+      "id": "ms-medicaid-pdl-notice",
+      "label": "Mississippi Medicaid PDL 变更通知 PDF",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "内容哈希相同（sha256 28e2f90152ca…，168802 字节）：跳过文本抽取、差异比对与模型复读",
+      "sha256": "28e2f90152cafaa3",
+      "bytes": 168802,
+      "skipped_steps": [
+        "pdftotext/HTML 抽取",
+        "行级差异",
+        "规则判定",
+        "模型复读（本来就不调用）"
+      ]
+    },
+    {
+      "id": "dexcom-cvs-notice",
+      "label": "Dexcom：CVS Caremark/Aetna 处方集变更通知",
+      "status": "changed",
+      "model_calls": 0,
+      "detail": "文本行变化：+3 / −1，只送审变化行",
+      "sha256": "56d367d5d5758b72",
+      "bytes": 352136,
+      "diff": {
+        "added": [
+          "CVS Caremark and Aetna coverage changes may limit patient choice in diabetes technology. The Diabetes Patient Advocacy Coalition (DPAC) has launched an action alert to help affected patients speak up for their right to choose the technology that works for them.",
+          "Make your voice heard by writing a letter to your employer",
+          "."
+        ],
+        "removed": [
+          "CVS Caremark and Aetna coverage changes may limit patient choice in diabetes technology. The Diabetes Patient Advocacy Coalition (DPAC) has launched an action alert to help affected patients speak up for their right to choose the technology that works for them. Make your voice heard."
+        ]
+      }
+    }
+  ],
+  "open_gaps_before": [],
+  "counts": {
+    "new": 0,
+    "substantive": 0,
+    "repeat": 12,
+    "pending": 1
+  },
+  "model_usage": {
+    "model": "无（规则引擎）",
+    "reasoning_effort": "不适用",
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "gaps": [],
+  "status": "success",
+  "open_gaps_after": [],
+  "last_complete_cutoff": "2026-12-05T18:44:28.640Z",
+  "ingest": {
+    "created": 0,
+    "updated": 1,
+    "unchanged": 0,
+    "errors": []
+  },
+  "finished_at": "2026-12-05T18:44:31.816Z",
+  "totals": {
+    "events": 27,
+    "sources": 42,
+    "claims": 92,
+    "changes": 38,
+    "revisions": 46
+  }
+}

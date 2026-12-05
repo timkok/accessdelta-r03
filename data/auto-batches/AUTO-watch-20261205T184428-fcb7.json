@@ -1,0 +1,27 @@
+{
+  "batch_id": "AUTO-watch-20261205T184428-fcb7",
+  "collected_at": "2026-12-05T18:44:28.640Z",
+  "coverage": {
+    "from": "2026-12-04",
+    "to": "2026-12-05"
+  },
+  "sources": [],
+  "events": [
+    {
+      "key": "cvs-aetna-cgm-libre",
+      "revision_note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）",
+      "changes": [
+        {
+          "key": "watch-56d367d5d5",
+          "date": "2026-12-05",
+          "type": "pending",
+          "time_unverified": false,
+          "published_at": "2026-12-05T18:44:28.640Z",
+          "summary": "监测到原文变化（+3/−1 行），例：CVS Caremark and Aetna coverage changes may limit patient choice in diabetes technology. The Diabetes Patient Advocacy C",
+          "source_keys": [],
+          "changes_judgment": false
+        }
+      ]
+    }
+  ]
+}

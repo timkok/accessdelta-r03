@@ -2451,6 +2451,17 @@
           "time_unverified": false,
           "source_ids": [],
           "recorded_at": "2026-12-04T18:54:15.065Z"
+        },
+        {
+          "id": "CHG-3f6ceb73",
+          "date": "2026-12-05",
+          "type": "pending",
+          "summary": "监测到原文变化（+3/−1 行），例：CVS Caremark and Aetna coverage changes may limit patient choice in diabetes technology. The Diabetes Patient Advocacy C",
+          "changes_judgment": false,
+          "published_at": "2026-12-05T18:44:28.640Z",
+          "time_unverified": false,
+          "source_ids": [],
+          "recorded_at": "2026-12-05T18:44:28.640Z"
         }
       ],
       "claims": [
@@ -2510,6 +2521,16 @@
           "at": "2026-12-04T18:54:15.065Z",
           "run_id": "watch-20261204T185415-5a24",
           "batch_id": "AUTO-watch-20261204T185415-5a24",
+          "fields": [
+            "changes"
+          ],
+          "note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）"
+        },
+        {
+          "rev": 3,
+          "at": "2026-12-05T18:44:28.640Z",
+          "run_id": "watch-20261205T184428-fcb7",
+          "batch_id": "AUTO-watch-20261205T184428-fcb7",
           "fields": [
             "changes"
           ],
@@ -4818,6 +4839,11 @@
       "hash": "58474f492218",
       "status": "success",
       "at": "2026-12-04T18:54:15.065Z"
+    },
+    "AUTO-watch-20261205T184428-fcb7": {
+      "hash": "d4504c8a93f9",
+      "status": "success",
+      "at": "2026-12-05T18:44:28.640Z"
     }
   },
   "runs": [
@@ -5194,6 +5220,35 @@
         "claims": 92,
         "changes": 37,
         "revisions": 45
+      }
+    },
+    {
+      "run_id": "watch-20261205T184428-fcb7",
+      "started_at": "2026-12-05T18:44:28.640Z",
+      "batches": [
+        {
+          "batch_id": "AUTO-watch-20261205T184428-fcb7",
+          "hash": "d4504c8a93f9",
+          "status": "success",
+          "created": 0,
+          "updated": 1,
+          "unchanged": 0,
+          "sources_new": 0,
+          "errors": []
+        }
+      ],
+      "status": "success",
+      "finished_at": "2026-12-05T18:44:28.640Z",
+      "coverage": {
+        "from": "2026-12-04",
+        "to": "2026-12-05"
+      },
+      "totals": {
+        "events": 27,
+        "sources": 42,
+        "claims": 92,
+        "changes": 38,
+        "revisions": 46
       }
     }
   ]
