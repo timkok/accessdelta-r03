@@ -1,17 +1,17 @@
 {
-  "last_complete_cutoff": "2026-12-05T18:44:28.640Z",
+  "last_complete_cutoff": "2026-12-06T18:38:37.095Z",
   "sources": {
     "fr-cms": {
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "fr-fda": {
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "fr-hrsa": {
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "fr-public-inspection": {
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "fda-novel-2026": {
       "rows": [
@@ -73,8 +73,8 @@
         "Adquey|2/12/2026",
         "Zycubo|1/12/2026"
       ],
-      "hash": "ba98643df981dd227767b9720709593c36f1e1a3447dd5e0d566443bff54f44b",
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "hash": "ea5b52168d0e035a7c724a1c303d81edd79c3aad8fc0e5613a87854cbb516c75",
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "uhc-commercial-bulletins": {
       "items": [
@@ -83,27 +83,27 @@
         "Medical Policy Update Bulletin: December 2026"
       ],
       "hash": "7bfe257f5f9407fe744f4e5d480ae5e062f24aec1358123e2fc67c7e9560a263",
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "cms-mfp-page": {
       "hash": "af85cfd834da6f88034694378ccedd3750c236fd6a2ceda426cf7d906d4e28a3",
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "cms-4215f-timeline": {
       "hash": "d885734fae0fd937554c47ef7fe20d4beaa608735ce336b55d58e02b866d0f03",
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "esi-npf-2027-exclusions": {
       "hash": "faf97cce4994a7c87dc36b4b34d268ebd1e5a5e42b09ae9ced7856e97816895d",
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "ms-medicaid-pdl-notice": {
       "hash": "28e2f90152cafaa3ea7290c670b4673fb963f06a76a9c226f9671f2d652247ff",
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     },
     "dexcom-cvs-notice": {
-      "hash": "56d367d5d5758b72cf0dbdc57f872f466cccf63057dd8da683cbad95984e42f2",
-      "last_ok_at": "2026-12-05T18:44:28.640Z"
+      "hash": "e6ecac11eac60c9091c2bd3a23b663a639555e421c1abbc68ef2e939aa3fd04f",
+      "last_ok_at": "2026-12-06T18:38:37.095Z"
     }
   },
   "fr_seen": {
@@ -249,6 +249,31 @@
         "substantive": 0,
         "repeat": 12,
         "pending": 1
+      },
+      "gaps": 0
+    },
+    {
+      "run_id": "watch-20261206T183837-4198",
+      "mode": "full",
+      "ci": {
+        "provider": "GitHub Actions",
+        "run_id": "47686494123",
+        "url": "https://github.com/timkok/accessdelta-r03/actions/runs/47686494123",
+        "event": "schedule"
+      },
+      "last_complete_cutoff": "2026-12-06T18:38:37.095Z",
+      "status": "success",
+      "started_at": "2026-12-06T18:38:37.095Z",
+      "finished_at": "2026-12-06T18:38:39.065Z",
+      "window": {
+        "from": "2026-12-05T18:44:28.640Z",
+        "to": "2026-12-06T18:38:37.095Z"
+      },
+      "counts": {
+        "new": 0,
+        "substantive": 0,
+        "repeat": 9,
+        "pending": 0
       },
       "gaps": 0
     }

@@ -5250,6 +5250,24 @@
         "changes": 38,
         "revisions": 46
       }
+    },
+    {
+      "run_id": "watch-20261206T183837-4198",
+      "started_at": "2026-12-06T18:38:37.095Z",
+      "finished_at": "2026-12-06T18:38:39.065Z",
+      "status": "success",
+      "batches": [],
+      "coverage": {
+        "from": "2026-12-05",
+        "to": "2026-12-06"
+      },
+      "totals": {
+        "events": 27,
+        "sources": 42,
+        "claims": 92,
+        "changes": 38,
+        "revisions": 46
+      }
     }
   ]
 }
