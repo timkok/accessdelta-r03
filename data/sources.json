@@ -481,5 +481,16 @@
     "access": "read",
     "locator": "91 FR 77858；DATES 段",
     "first_seen": "2026-12-04T18:54:15.065Z"
+  },
+  {
+    "id": "SRC-3ed30ca6",
+    "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026#Velexbru",
+    "publisher": "FDA CDER",
+    "title": "Novel Drug Approvals for 2026",
+    "doc_type": "official",
+    "pub_date": "2026-12-03",
+    "access": "read",
+    "locator": "表格第 58. 行",
+    "first_seen": "2026-12-07T23:43:54.219Z"
   }
 ]

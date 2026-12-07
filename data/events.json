@@ -2475,6 +2475,17 @@
         "time_unverified": false,
         "source_ids": [],
         "recorded_at": "2026-12-05T18:44:28.640Z"
+      },
+      {
+        "id": "CHG-0f162f16",
+        "date": "2026-12-07",
+        "type": "pending",
+        "summary": "监测到原文变化（+12/−12 行），例：Advocate for patient choice with DPAC. CVS Caremark and Aetna coverage changes may limit patient choice in diabetes tech",
+        "changes_judgment": false,
+        "published_at": "2026-12-07T23:43:54.219Z",
+        "time_unverified": false,
+        "source_ids": [],
+        "recorded_at": "2026-12-07T23:43:54.219Z"
       }
     ],
     "claims": [
@@ -2544,6 +2555,16 @@
         "at": "2026-12-05T18:44:28.640Z",
         "run_id": "watch-20261205T184428-fcb7",
         "batch_id": "AUTO-watch-20261205T184428-fcb7",
+        "fields": [
+          "changes"
+        ],
+        "note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）"
+      },
+      {
+        "rev": 4,
+        "at": "2026-12-07T23:43:54.219Z",
+        "run_id": "watch-20261207T234354-edc0",
+        "batch_id": "AUTO-watch-20261207T234354-edc0",
         "fields": [
           "changes"
         ],
@@ -3806,6 +3827,91 @@
     "payers": [
       "CMS/Medicare"
     ]
+  },
+  {
+    "id": "EVT-dce20e38",
+    "key": "fda-novel-velexbru-2026-12-03",
+    "changes": [
+      {
+        "id": "CHG-6deb82ed",
+        "date": "2026-12-03",
+        "type": "pending",
+        "summary": "FDA 新药表新增：Velexbru，To treat adults with primary central nervous system lymphoma。覆盖与可及性未核实。",
+        "changes_judgment": false,
+        "time_unverified": false,
+        "source_ids": [
+          "SRC-3ed30ca6"
+        ],
+        "recorded_at": "2026-12-07T23:43:54.219Z"
+      }
+    ],
+    "claims": [
+      {
+        "id": "CLM-60d30b1a",
+        "text": "Velexbru（tirabrutinib）12/3/2026 获批：To treat adults with primary central nervous system lymphoma",
+        "kind": "fact",
+        "locator": "表格第 58. 行",
+        "source_ids": [
+          "SRC-3ed30ca6"
+        ]
+      }
+    ],
+    "key_dates": [
+      {
+        "kind": "event",
+        "date": "2026-12-03",
+        "label": "FDA 批准",
+        "estimated": false,
+        "source_ids": [
+          "SRC-3ed30ca6"
+        ]
+      }
+    ],
+    "revisions": [
+      {
+        "rev": 1,
+        "at": "2026-12-07T23:43:54.219Z",
+        "run_id": "watch-20261207T234354-edc0",
+        "batch_id": "AUTO-watch-20261207T234354-edc0",
+        "fields": [
+          "(created)"
+        ],
+        "note": "首次录入"
+      }
+    ],
+    "title": "［自动发现］FDA 批准 Velexbru（tirabrutinib）",
+    "summary": "To treat adults with primary central nervous system lymphoma",
+    "policy_status": "final",
+    "evidence": "A",
+    "impact": 2,
+    "misread": "批准日不是可及日。",
+    "event_date": {
+      "date": "2026-12-03",
+      "kind": "event"
+    },
+    "analysis": {
+      "fact": "Velexbru 获批",
+      "prior": "未上市",
+      "baseline_verified": true,
+      "delta": "新批准",
+      "mechanism": "批准 ≠ 供货 ≠ 覆盖",
+      "implication": "待核实",
+      "next_check": "跟踪主要计划的新药审查政策"
+    },
+    "topics": [
+      "FDA 批准",
+      "自动发现"
+    ],
+    "channels": [],
+    "audiences": [
+      "Market Access/Payer 团队",
+      "医学事务"
+    ],
+    "companies": [],
+    "products": [
+      "Velexbru"
+    ],
+    "payers": []
   },
   {
     "id": "EVT-e25330c3",

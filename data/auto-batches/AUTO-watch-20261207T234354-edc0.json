@@ -1,0 +1,108 @@
+{
+  "batch_id": "AUTO-watch-20261207T234354-edc0",
+  "collected_at": "2026-12-07T23:43:54.219Z",
+  "coverage": {
+    "from": "2026-12-06",
+    "to": "2026-12-07"
+  },
+  "sources": [
+    {
+      "key": "src-fda-novel-velexbru-2026-12-03",
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026#Velexbru",
+      "publisher": "FDA CDER",
+      "title": "Novel Drug Approvals for 2026",
+      "doc_type": "official",
+      "pub_date": "2026-12-03",
+      "access": "read",
+      "locator": "表格第 58. 行"
+    }
+  ],
+  "events": [
+    {
+      "key": "fda-novel-velexbru-2026-12-03",
+      "title": "［自动发现］FDA 批准 Velexbru（tirabrutinib）",
+      "summary": "To treat adults with primary central nervous system lymphoma",
+      "event_date": {
+        "date": "2026-12-03",
+        "kind": "event"
+      },
+      "policy_status": "final",
+      "evidence": "A",
+      "impact": 2,
+      "auto": true,
+      "topics": [
+        "FDA 批准",
+        "自动发现"
+      ],
+      "channels": [],
+      "audiences": [
+        "Market Access/Payer 团队",
+        "医学事务"
+      ],
+      "companies": [],
+      "products": [
+        "Velexbru"
+      ],
+      "payers": [],
+      "key_dates": [
+        {
+          "kind": "event",
+          "date": "2026-12-03",
+          "label": "FDA 批准",
+          "source_keys": [
+            "src-fda-novel-velexbru-2026-12-03"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "key": "approval",
+          "date": "2026-12-03",
+          "type": "pending",
+          "summary": "FDA 新药表新增：Velexbru，To treat adults with primary central nervous system lymphoma。覆盖与可及性未核实。",
+          "source_keys": [
+            "src-fda-novel-velexbru-2026-12-03"
+          ],
+          "changes_judgment": false
+        }
+      ],
+      "claims": [
+        {
+          "key": "c1",
+          "text": "Velexbru（tirabrutinib）12/3/2026 获批：To treat adults with primary central nervous system lymphoma",
+          "kind": "fact",
+          "source_keys": [
+            "src-fda-novel-velexbru-2026-12-03"
+          ],
+          "locator": "表格第 58. 行"
+        }
+      ],
+      "analysis": {
+        "fact": "Velexbru 获批",
+        "prior": "未上市",
+        "baseline_verified": true,
+        "delta": "新批准",
+        "mechanism": "批准 ≠ 供货 ≠ 覆盖",
+        "implication": "待核实",
+        "next_check": "跟踪主要计划的新药审查政策"
+      },
+      "misread": "批准日不是可及日。"
+    },
+    {
+      "key": "cvs-aetna-cgm-libre",
+      "revision_note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）",
+      "changes": [
+        {
+          "key": "watch-b74137942b",
+          "date": "2026-12-07",
+          "type": "pending",
+          "time_unverified": false,
+          "published_at": "2026-12-07T23:43:54.219Z",
+          "summary": "监测到原文变化（+12/−12 行），例：Advocate for patient choice with DPAC. CVS Caremark and Aetna coverage changes may limit patient choice in diabetes tech",
+          "source_keys": [],
+          "changes_judgment": false
+        }
+      ]
+    }
+  ]
+}

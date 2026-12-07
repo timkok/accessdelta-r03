@@ -2462,6 +2462,17 @@
           "time_unverified": false,
           "source_ids": [],
           "recorded_at": "2026-12-05T18:44:28.640Z"
+        },
+        {
+          "id": "CHG-0f162f16",
+          "date": "2026-12-07",
+          "type": "pending",
+          "summary": "监测到原文变化（+12/−12 行），例：Advocate for patient choice with DPAC. CVS Caremark and Aetna coverage changes may limit patient choice in diabetes tech",
+          "changes_judgment": false,
+          "published_at": "2026-12-07T23:43:54.219Z",
+          "time_unverified": false,
+          "source_ids": [],
+          "recorded_at": "2026-12-07T23:43:54.219Z"
         }
       ],
       "claims": [
@@ -2531,6 +2542,16 @@
           "at": "2026-12-05T18:44:28.640Z",
           "run_id": "watch-20261205T184428-fcb7",
           "batch_id": "AUTO-watch-20261205T184428-fcb7",
+          "fields": [
+            "changes"
+          ],
+          "note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）"
+        },
+        {
+          "rev": 4,
+          "at": "2026-12-07T23:43:54.219Z",
+          "run_id": "watch-20261207T234354-edc0",
+          "batch_id": "AUTO-watch-20261207T234354-edc0",
           "fields": [
             "changes"
           ],
@@ -4283,6 +4304,91 @@
       "companies": [],
       "products": [],
       "payers": []
+    },
+    "EVT-dce20e38": {
+      "id": "EVT-dce20e38",
+      "key": "fda-novel-velexbru-2026-12-03",
+      "changes": [
+        {
+          "id": "CHG-6deb82ed",
+          "date": "2026-12-03",
+          "type": "pending",
+          "summary": "FDA 新药表新增：Velexbru，To treat adults with primary central nervous system lymphoma。覆盖与可及性未核实。",
+          "changes_judgment": false,
+          "time_unverified": false,
+          "source_ids": [
+            "SRC-3ed30ca6"
+          ],
+          "recorded_at": "2026-12-07T23:43:54.219Z"
+        }
+      ],
+      "claims": [
+        {
+          "id": "CLM-60d30b1a",
+          "text": "Velexbru（tirabrutinib）12/3/2026 获批：To treat adults with primary central nervous system lymphoma",
+          "kind": "fact",
+          "locator": "表格第 58. 行",
+          "source_ids": [
+            "SRC-3ed30ca6"
+          ]
+        }
+      ],
+      "key_dates": [
+        {
+          "kind": "event",
+          "date": "2026-12-03",
+          "label": "FDA 批准",
+          "estimated": false,
+          "source_ids": [
+            "SRC-3ed30ca6"
+          ]
+        }
+      ],
+      "revisions": [
+        {
+          "rev": 1,
+          "at": "2026-12-07T23:43:54.219Z",
+          "run_id": "watch-20261207T234354-edc0",
+          "batch_id": "AUTO-watch-20261207T234354-edc0",
+          "fields": [
+            "(created)"
+          ],
+          "note": "首次录入"
+        }
+      ],
+      "title": "［自动发现］FDA 批准 Velexbru（tirabrutinib）",
+      "summary": "To treat adults with primary central nervous system lymphoma",
+      "policy_status": "final",
+      "evidence": "A",
+      "impact": 2,
+      "misread": "批准日不是可及日。",
+      "event_date": {
+        "date": "2026-12-03",
+        "kind": "event"
+      },
+      "analysis": {
+        "fact": "Velexbru 获批",
+        "prior": "未上市",
+        "baseline_verified": true,
+        "delta": "新批准",
+        "mechanism": "批准 ≠ 供货 ≠ 覆盖",
+        "implication": "待核实",
+        "next_check": "跟踪主要计划的新药审查政策"
+      },
+      "topics": [
+        "FDA 批准",
+        "自动发现"
+      ],
+      "channels": [],
+      "audiences": [
+        "Market Access/Payer 团队",
+        "医学事务"
+      ],
+      "companies": [],
+      "products": [
+        "Velexbru"
+      ],
+      "payers": []
     }
   },
   "sources": {
@@ -4768,6 +4874,17 @@
       "access": "read",
       "locator": "91 FR 77858；DATES 段",
       "first_seen": "2026-12-04T18:54:15.065Z"
+    },
+    "SRC-3ed30ca6": {
+      "id": "SRC-3ed30ca6",
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026#Velexbru",
+      "publisher": "FDA CDER",
+      "title": "Novel Drug Approvals for 2026",
+      "doc_type": "official",
+      "pub_date": "2026-12-03",
+      "access": "read",
+      "locator": "表格第 58. 行",
+      "first_seen": "2026-12-07T23:43:54.219Z"
     }
   },
   "source_keys": {
@@ -4812,7 +4929,8 @@
     "fr-2026-24603": "SRC-4c1f46f9",
     "fr-2026-24517": "SRC-79575ee3",
     "fr-2026-24479": "SRC-d9c9efe0",
-    "fr-2026-24478": "SRC-1a918c42"
+    "fr-2026-24478": "SRC-1a918c42",
+    "src-fda-novel-velexbru-2026-12-03": "SRC-3ed30ca6"
   },
   "ingested_batches": {
     "R01-B001-initial-research": {
@@ -4844,6 +4962,11 @@
       "hash": "d4504c8a93f9",
       "status": "success",
       "at": "2026-12-05T18:44:28.640Z"
+    },
+    "AUTO-watch-20261207T234354-edc0": {
+      "hash": "f71f01500864",
+      "status": "success",
+      "at": "2026-12-07T23:43:54.219Z"
     }
   },
   "runs": [
@@ -5267,6 +5390,35 @@
         "claims": 92,
         "changes": 38,
         "revisions": 46
+      }
+    },
+    {
+      "run_id": "watch-20261207T234354-edc0",
+      "started_at": "2026-12-07T23:43:54.219Z",
+      "batches": [
+        {
+          "batch_id": "AUTO-watch-20261207T234354-edc0",
+          "hash": "f71f01500864",
+          "status": "success",
+          "created": 1,
+          "updated": 1,
+          "unchanged": 0,
+          "sources_new": 1,
+          "errors": []
+        }
+      ],
+      "status": "success",
+      "finished_at": "2026-12-07T23:43:54.219Z",
+      "coverage": {
+        "from": "2026-12-06",
+        "to": "2026-12-07"
+      },
+      "totals": {
+        "events": 28,
+        "sources": 43,
+        "claims": 93,
+        "changes": 40,
+        "revisions": 48
       }
     }
   ]
