@@ -1,0 +1,27 @@
+{
+  "batch_id": "AUTO-watch-20261208T215221-ee1a",
+  "collected_at": "2026-12-08T21:52:21.530Z",
+  "coverage": {
+    "from": "2026-12-07",
+    "to": "2026-12-08"
+  },
+  "sources": [],
+  "events": [
+    {
+      "key": "cvs-aetna-cgm-libre",
+      "revision_note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）",
+      "changes": [
+        {
+          "key": "watch-7e8c237c75",
+          "date": "2026-12-08",
+          "type": "pending",
+          "time_unverified": false,
+          "published_at": "2026-12-08T21:52:21.530Z",
+          "summary": "监测到原文变化（+0/−1 行），例：Dexcom Media Kit",
+          "source_keys": [],
+          "changes_judgment": false
+        }
+      ]
+    }
+  ]
+}

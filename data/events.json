@@ -2486,6 +2486,17 @@
         "time_unverified": false,
         "source_ids": [],
         "recorded_at": "2026-12-07T23:43:54.219Z"
+      },
+      {
+        "id": "CHG-6798e3e2",
+        "date": "2026-12-08",
+        "type": "pending",
+        "summary": "监测到原文变化（+0/−1 行），例：Dexcom Media Kit",
+        "changes_judgment": false,
+        "published_at": "2026-12-08T21:52:21.530Z",
+        "time_unverified": false,
+        "source_ids": [],
+        "recorded_at": "2026-12-08T21:52:21.530Z"
       }
     ],
     "claims": [
@@ -2565,6 +2576,16 @@
         "at": "2026-12-07T23:43:54.219Z",
         "run_id": "watch-20261207T234354-edc0",
         "batch_id": "AUTO-watch-20261207T234354-edc0",
+        "fields": [
+          "changes"
+        ],
+        "note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）"
+      },
+      {
+        "rev": 5,
+        "at": "2026-12-08T21:52:21.530Z",
+        "run_id": "watch-20261208T215221-ee1a",
+        "batch_id": "AUTO-watch-20261208T215221-ee1a",
         "fields": [
           "changes"
         ],

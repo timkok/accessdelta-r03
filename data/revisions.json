@@ -391,6 +391,16 @@
           "changes"
         ],
         "note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）"
+      },
+      {
+        "rev": 5,
+        "at": "2026-12-08T21:52:21.530Z",
+        "run_id": "watch-20261208T215221-ee1a",
+        "batch_id": "AUTO-watch-20261208T215221-ee1a",
+        "fields": [
+          "changes"
+        ],
+        "note": "自动监测：Dexcom：CVS Caremark/Aetna 处方集变更通知 文本变化（待核实）"
       }
     ]
   },
