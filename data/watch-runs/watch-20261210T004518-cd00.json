@@ -1,0 +1,180 @@
+{
+  "run_id": "watch-20261210T004518-cd00",
+  "mode": "full",
+  "trigger": "schedule",
+  "ci": {
+    "provider": "GitHub Actions",
+    "run_id": "48442478616",
+    "url": "https://github.com/timkok/accessdelta-r03/actions/runs/48442478616",
+    "event": "schedule"
+  },
+  "started_at": "2026-12-10T00:45:18.072Z",
+  "window": {
+    "from": "2026-12-08T21:52:21.530Z",
+    "to": "2026-12-10T00:45:18.072Z"
+  },
+  "sources": [
+    {
+      "id": "fr-cms",
+      "label": "Federal Register：CMS 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 0 份；已知/重复 0；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-fda",
+      "label": "Federal Register：FDA 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 8 份；已知/重复 8；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-hrsa",
+      "label": "Federal Register：HRSA 文件",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 2 份；已知/重复 2；规则判定无关 0；新增待核实 0"
+    },
+    {
+      "id": "fr-public-inspection",
+      "label": "Federal Register 公开查阅（次日刊登文件）",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "返回 1 份；已知/重复 0；规则判定无关 1；新增待核实 0"
+    },
+    {
+      "id": "fda-novel-2026",
+      "label": "FDA Novel Drug Approvals 2026 表",
+      "status": "changed_no_new_rows",
+      "model_calls": 0,
+      "detail": "表格行 58；新增 0（页面其他部分变化不计为新进展）",
+      "sha256": "738689648acc5695",
+      "bytes": 46335
+    },
+    {
+      "id": "uhc-commercial-bulletins",
+      "label": "UHC 商业保险医疗政策公告索引",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "内容哈希相同（sha256 245f51f8342c…，376973 字节）：跳过文本抽取、差异比对与模型复读",
+      "sha256": "245f51f8342ccf35",
+      "bytes": 376973,
+      "skipped_steps": [
+        "pdftotext/HTML 抽取",
+        "行级差异",
+        "规则判定",
+        "模型复读（本来就不调用）"
+      ]
+    },
+    {
+      "id": "cms-mfp-page",
+      "label": "CMS Selected Drugs and Negotiated Prices 页面",
+      "status": "unchanged_text",
+      "model_calls": 0,
+      "detail": "字节不同但文本相同（如重新上传）：不算新进展",
+      "sha256": "7a54a24b8e656eb8",
+      "bytes": 220873
+    },
+    {
+      "id": "cms-4215f-timeline",
+      "label": "CMS IPAY 2029 时间表 PDF",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "内容哈希相同（sha256 d885734fae0f…，331227 字节）：跳过文本抽取、差异比对与模型复读",
+      "sha256": "d885734fae0fd937",
+      "bytes": 331227,
+      "skipped_steps": [
+        "pdftotext/HTML 抽取",
+        "行级差异",
+        "规则判定",
+        "模型复读（本来就不调用）"
+      ]
+    },
+    {
+      "id": "esi-npf-2027-exclusions",
+      "label": "Express Scripts 2027 NPF 排除清单 PDF",
+      "status": "failed",
+      "model_calls": 0,
+      "detail": "fetch failed"
+    },
+    {
+      "id": "ms-medicaid-pdl-notice",
+      "label": "Mississippi Medicaid PDL 变更通知 PDF",
+      "status": "unchanged",
+      "model_calls": 0,
+      "detail": "内容哈希相同（sha256 28e2f90152ca…，168802 字节）：跳过文本抽取、差异比对与模型复读",
+      "sha256": "28e2f90152cafaa3",
+      "bytes": 168802,
+      "skipped_steps": [
+        "pdftotext/HTML 抽取",
+        "行级差异",
+        "规则判定",
+        "模型复读（本来就不调用）"
+      ]
+    },
+    {
+      "id": "dexcom-cvs-notice",
+      "label": "Dexcom：CVS Caremark/Aetna 处方集变更通知",
+      "status": "changed",
+      "model_calls": 0,
+      "detail": "文本行变化：+1 / −0，只送审变化行",
+      "sha256": "e4967ecbf800a0a5",
+      "bytes": 356137,
+      "diff": {
+        "added": [
+          "1-866-400-5183"
+        ],
+        "removed": []
+      }
+    }
+  ],
+  "open_gaps_before": [],
+  "counts": {
+    "new": 0,
+    "substantive": 0,
+    "repeat": 11,
+    "pending": 1
+  },
+  "model_usage": {
+    "model": "无（规则引擎）",
+    "reasoning_effort": "不适用",
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "gaps": [
+    {
+      "source": "esi-npf-2027-exclusions",
+      "label": "Express Scripts 2027 NPF 排除清单 PDF",
+      "from": "2026-12-08T21:52:21.530Z",
+      "to": "2026-12-10T00:45:18.072Z",
+      "reason": "fetch failed"
+    }
+  ],
+  "status": "partial",
+  "open_gaps_after": [
+    {
+      "source": "esi-npf-2027-exclusions",
+      "label": "Express Scripts 2027 NPF 排除清单 PDF",
+      "from": "2026-12-08T21:52:21.530Z",
+      "run_id": "watch-20261210T004518-cd00",
+      "run_cutoff": "2026-12-10T00:45:18.072Z",
+      "reason": "fetch failed"
+    }
+  ],
+  "last_complete_cutoff": "2026-12-08T21:52:21.530Z",
+  "ingest": {
+    "created": 0,
+    "updated": 1,
+    "unchanged": 0,
+    "errors": []
+  },
+  "finished_at": "2026-12-10T00:45:29.992Z",
+  "totals": {
+    "events": 28,
+    "sources": 43,
+    "claims": 93,
+    "changes": 42,
+    "revisions": 50
+  }
+}
